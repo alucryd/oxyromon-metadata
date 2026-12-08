@@ -78,9 +78,10 @@ def check_file(path: Path, validator: jsonschema.Draft202012Validator) -> list[s
             f'the file names {group if group else "no release group"}, the data names {data_group}'
         )
 
-    # one ROM's SHA1 belongs to one release: listing it under two names makes
-    # the annotation match both
-    seen: dict[str, str] = {}
+    # a release matches a game holding all of its SHA1s, so a SHA1 may be
+    # shared, as an audio track two regions ship, but two releases with the
+    # same SHA1s annotate the same game twice
+    seen: dict[frozenset[str], str] = {}
     releases = annotations.get('releases', [])
 
     if isinstance(releases, list):
@@ -91,19 +92,15 @@ def check_file(path: Path, validator: jsonschema.Draft202012Validator) -> list[s
             name = str(release.get('name', ''))
             sha1s = release.get('sha1', [])
 
-            if not isinstance(sha1s, list):
+            if not isinstance(sha1s, list) or not sha1s:
                 continue
 
-            for sha1 in sha1s:
-                if not isinstance(sha1, str):
-                    continue
+            key = frozenset(sha1 for sha1 in sha1s if isinstance(sha1, str))
 
-                if sha1 in seen and seen[sha1] != name:
-                    problems.append(
-                        f'SHA1 {sha1} is listed for both "{seen[sha1]}" and "{name}"'
-                    )
-
-                seen[sha1] = name
+            if key in seen:
+                problems.append(f'"{seen[key]}" and "{name}" list the same SHA1s')
+            else:
+                seen[key] = name
 
     return problems
 

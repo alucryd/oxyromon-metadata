@@ -12,9 +12,12 @@ ships, verified in the game, and its refresh rate on systems with a video standa
 ## Rules
 
 - Entries are keyed by SHA1, not name: DATs rename games, the dumps' hashes don't
-  change. The name is for humans; a release matches when any of its ROMs' SHA1s does.
+  change. The name is for humans. List the SHA1s of all the release's ROMs: a release
+  matches a game holding every one of them, so a track two regions share may appear
+  in both releases.
 - `languages` means verified in the game, not read off the name. That is the point: a
-  name that says `(En,Fr)` needs no annotation.
+  name that says `(En,Fr)` needs no annotation. A release annotated only for its
+  refresh rate leaves `languages` out, and ranks by its name's tags.
 - `refresh_rate` is `50`, `60` or `50/60` (selectable, the PAL60 case), and only
   meaningful when the system's `video_standard` is true.
 - Bump `version`, a `YYYY-MM-DD` date, with every change: oxyromon skips the version it

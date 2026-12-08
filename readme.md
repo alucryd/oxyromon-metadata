@@ -12,6 +12,8 @@ which `import-metadata` reads. It also carries Retool's `metadata`, `mias` and
 
 ## Contributions
 
+Contributions are accepted under the repository's [BSD 3-Clause License](LICENSE).
+
 ### Release annotations
 
 Annotation files hold the per-release facts a DAT name doesn't carry: the languages a

@@ -41,7 +41,8 @@
     "release": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["name", "sha1", "languages"],
+      "required": ["name", "sha1"],
+      "anyOf": [{ "required": ["languages"] }, { "required": ["refresh_rate"] }],
       "properties": {
         "name": {
           "type": "string",
@@ -54,7 +55,7 @@
           "minItems": 1,
           "uniqueItems": true,
           "items": { "$ref": "#/$defs/sha1" },
-          "description": "The SHA1s of the release's ROMs, lower-case. A release matches when any one of its ROMs' SHA1s is listed.",
+          "description": "The SHA1s of all the release's ROMs, lower-case. A release matches a game holding every one of them, so a track two regions share doesn't lend one the other's languages.",
           "$comment": "Lower-case SHA-1, 40 hex digits."
         },
         "languages": {
@@ -62,7 +63,7 @@
           "minItems": 1,
           "uniqueItems": true,
           "items": { "$ref": "#/$defs/language" },
-          "description": "The languages the release ships, verified in the game, not read off the name: `En`, `Fr`. This is what outranks the name's tags in oxyromon's election.",
+          "description": "The languages the release ships, verified in the game, not read off the name: `En`, `Fr`. This is what outranks the name's tags in oxyromon's election. Leave it out of a release annotated only for its refresh rate, which then ranks by its name's tags.",
           "$comment": "Language codes, one capital letter then one or two lower-case, as DATs write them: En, Fr, Ja."
         },
         "refresh_rate": {
