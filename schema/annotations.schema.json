@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/alucryd/oxyromon-metadata/schema/annotations.schema.json",
+  "title": "oxyromon-metadata annotations",
+  "description": "Per-release facts a DAT name doesn't carry: the languages a release ships, verified in the game, and its refresh rate on systems with a video standard. oxyromon's `import-metadata` reads these; entries are keyed by ROM SHA1, not name, so a DAT that renames a game leaves the annotation matching. The file name picks the system and release group, as `Panasonic - 3DO Interactive Multiplayer (Redump).json`.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "system", "releases"],
+  "properties": {
+    "version": {
+      "type": "string",
+      "description": "The version of this file, as a date: reimporting the same version is a no-op unless forced, so bump it whenever a release's facts change.",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "$comment": "A YYYY-MM-DD date."
+    },
+    "system": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The system's name as its DAT gives it, without the release group: `Panasonic - 3DO Interactive Multiplayer`. The file name's part before ` (Group)` must match.",
+      "$comment": "Must equal the file name minus the release group and extension."
+    },
+    "group": {
+      "type": "string",
+      "enum": ["MAME Redump", "No-Intro", "Redump", "TOSEC"],
+      "description": "The release group whose DAT this matches, which must be the group the file name ends with. When a system's DAT comes from another group, oxyromon skips the file.",
+      "$comment": "Must be the release group the file name ends with, and the system's DAT's group."
+    },
+    "video_standard": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether the system has a video standard, where a release's refresh rate matters: the PAL/NTSC case. Inert until oxyromon ranks on refresh rate.",
+      "$comment": "Set true only on systems where 50 Hz and 60 Hz releases differ, as PAL and NTSC consoles."
+    },
+    "releases": {
+      "type": "array",
+      "description": "The annotated releases. Order is irrelevant; oxyromon keys each on its SHA1s.",
+      "items": { "$ref": "#/$defs/release" }
+    }
+  },
+  "$defs": {
+    "release": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "sha1"],
+      "anyOf": [{ "required": ["languages"] }, { "required": ["refresh_rate"] }],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The release's name for humans, as its DAT lists it: `Theme Park (USA)`. Nothing keys on it, so a rename costs nothing.",
+          "$comment": "For readers only. oxyromon matches on SHA1."
+        },
+        "sha1": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/sha1" },
+          "description": "The SHA1s of all the release's ROMs, lower-case. A release matches a game holding every one of them, so a track two regions share doesn't lend one the other's languages.",
+          "$comment": "Lower-case SHA-1, 40 hex digits."
+        },
+        "languages": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/language" },
+          "description": "The languages the release ships, verified in the game, not read off the name: `En`, `Fr`. This is what outranks the name's tags in oxyromon's election. Leave it out of a release annotated only for its refresh rate, which then ranks by its name's tags.",
+          "$comment": "Language codes, one capital letter then one or two lower-case, as DATs write them: En, Fr, Ja."
+        },
+        "refresh_rate": {
+          "type": "string",
+          "enum": ["50", "60", "50/60"],
+          "description": "The refresh rate the release runs at: `50` or `60`, or `50/60` when it offers both, the PAL60 case. Only meaningful where `video_standard` is true.",
+          "$comment": "One of 50, 60, or 50/60."
+        },
+        "source": {
+          "type": "string",
+          "description": "How the languages were verified, for the next reader: `tested on hardware`, a manual, a database.",
+          "$comment": "Free-form provenance."
+        }
+      }
+    },
+    "sha1": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "language": {
+      "type": "string",
+      "pattern": "^[A-Z][a-z]{1,2}$"
+    }
+  }
+}

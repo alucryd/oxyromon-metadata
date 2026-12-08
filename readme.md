@@ -3,10 +3,25 @@
 > [Read the thread](https://github.com/unexpectedpanda/retool/issues/337) for more
 > information on what this means.
 
-This is the repository for [Retool's](https://unexpectedpanda.github.io/retool/) clone
-lists and metadata files. It also hosts `config/internal-config.json`.
+This repository is forked from
+[retool-clonelists-metadata](https://github.com/unexpectedpanda/retool-clonelists-metadata)
+and holds the data [oxyromon](https://github.com/alucryd/oxyromon) consumes: Retool's clone
+lists, which `import-clone-lists` reads, and per-release annotations keyed by ROM SHA1,
+which `import-metadata` reads. It also carries Retool's `metadata`, `mias` and
+`retroachievements` files, and `config/internal-config.json`.
 
 ## Contributions
+
+Contributions are accepted under the repository's [BSD 3-Clause License](LICENSE).
+
+### Release annotations
+
+Annotation files hold the per-release facts a DAT name doesn't carry: the languages a
+release ships, verified in the game, and its refresh rate on systems with a video
+standard. Contributions are welcome: read
+[annotations/README.md](annotations/README.md) for the format and the rules, and open a
+pull request, which CI validates against
+[schema/annotations.schema.json](schema/annotations.schema.json).
 
 ### Clone lists
 
