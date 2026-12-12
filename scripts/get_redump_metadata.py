@@ -277,6 +277,39 @@ def generate_system(db: sqlite3.Connection, code: str) -> dict[str, dict[str, An
     return dict(sorted(entries.items()))
 
 
+def dump_entries(entries: dict[str, dict[str, Any]]) -> str:
+    """
+    Serialize entries the way the metadata files are stored.
+
+    The files are tab-indented with the `languages` array kept inline,
+    which `json.dumps` with an indent never does; expanding the arrays
+    would rewrite every entry and hide the real differences in noise.
+
+    Args:
+        entries (dict[str, dict[str, Any]]): The entries keyed by DAT name.
+
+    Returns:
+        str: The file text, without a trailing newline.
+    """
+    if not entries:
+        return "{}"
+    names = list(entries)
+    blocks: list[str] = []
+    for name in names:
+        value = entries[name]
+        langs = f'\t\t"languages": {json.dumps(value["languages"])}'
+        props: list[str] = []
+        if "localName" in value:
+            langs += ","
+            local = json.dumps(str(value["localName"]), ensure_ascii=False)
+            props.append(f"\t\t\"localName\": {local}")
+        props.insert(0, langs)
+        comma = "" if name == names[-1] else ","
+        key = json.dumps(name, ensure_ascii=False)
+        blocks.append(f"\t{key}: {{\n" + "\n".join(props) + f"\n\t}}{comma}")
+    return "{\n" + "\n".join(blocks) + "\n}"
+
+
 def resolve_target(system_type: str, manufacturer: str, name: str) -> Path:
     """
     Pick the metadata file to write, tracking an existing file's name.
@@ -342,8 +375,7 @@ def main() -> int:
             f"{code}: {len(entries)} entries, {with_lang} with languages -> {target.name}"
         )
         if not args.dry_run:
-            text = json.dumps(entries, indent="\t", ensure_ascii=False)
-            target.write_text(text + "\n", encoding="utf-8")
+            target.write_text(dump_entries(entries) + "\n", encoding="utf-8")
     return 0
 
 
