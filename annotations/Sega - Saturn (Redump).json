@@ -1,0 +1,2696 @@
+{
+  "version": "2026-12-13",
+  "system": "Sega - Saturn",
+  "group": "Redump",
+  "video_standard": true,
+  "releases": [
+    {
+      "name": "3D Lemmings (Europe)",
+      "sha1": [
+        "3f6f992c077f061b211a3861111389a0c0470e9a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Actua Golf (Europe) (En,Fr,De)",
+      "sha1": [
+        "d987d53e844f07b9afe774171240a4de40349a4b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Actua Soccer - Club Edition (Europe)",
+      "sha1": [
+        "a06bd0008ff74290bf7fe98bd774a850473bd919"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Alien Trilogy (Europe) (En,Fr,Es,It) (4S)",
+      "sha1": [
+        "4d1f55af50226c49799c0372356e8efd92a66186"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Alien Trilogy (Europe) (En,Fr,Es,It) (7S)",
+      "sha1": [
+        "a414aa591399ef6d571a54dd8301b6fddf15b0bd"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Alien Trilogy (Europe) (En,Fr,Es,It) (Beta) (1996-07-23)",
+      "sha1": [
+        "a08a24ee747d31b4d22f83c69e184c841ecb312d"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Alien Trilogy (Germany)",
+      "sha1": [
+        "e1b4162fbc7adb9c086ee92bc9c5bde27bc60ab4"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Alone in the Dark - Jack Is Back (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "2e50a0b96fd968088bb3d4ccb8f6f03fc3fcef7a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Amok (Europe) (En,Fr,De,Es,It,Nl)",
+      "sha1": [
+        "2c304fdbe567bf95a87cd0e664eb9b275aaad9ec"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Andretti Racing (Europe)",
+      "sha1": [
+        "e0ddf8aff53dff70ca3504ba7c40876e70cc5683"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Andretti Racing (France)",
+      "sha1": [
+        "960838acf47005e59377833cbdcfdebc5d2fe8ef"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Andretti Racing (Germany)",
+      "sha1": [
+        "2506b75a5e852b393c8387f93e69eefe9bb7e254"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Arcade's Greatest Hits - The Atari Collection 1 (Europe)",
+      "sha1": [
+        "7375c807548c33e98a4f0f24ea8efbfbe8bc1d0a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Area 51 (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "3899ffb64fd792e620dc9f9259315bb4090e46e1"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Athlete Kings (Europe)",
+      "sha1": [
+        "d355ff91a0dc186b432deec35cd3bc5d5dcfb708"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Atlantis - The Lost Tales (Europe) (En,De,Es) (Disc 1)",
+      "sha1": [
+        "7baf48f0e684ffd78a7c24e6f1496c29175d9ce5"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Atlantis - The Lost Tales (Europe) (En,De,Es) (Disc 2)",
+      "sha1": [
+        "b14df42dea35348a377cf393568797b6b3a90d2b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Atlantis - The Lost Tales (France) (Disc 1)",
+      "sha1": [
+        "51be28111eb05fbe00d5b8913ca2d9a2bae4c23e"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Atlantis - The Lost Tales (France) (Disc 2)",
+      "sha1": [
+        "afcfb4844e2da67046ecad314e5bcc2594260e6b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Baku Baku Animal - World Zookeeper Contest (Europe)",
+      "sha1": [
+        "887da4510c90b3ba7bf5eb943bd5e21ef6648fe5"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Batman Forever - The Arcade Game (Europe)",
+      "sha1": [
+        "bf5877cd9b9006fc1354f0de0f128864a84c4b08"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Battle Arena Toshinden Remix (Europe)",
+      "sha1": [
+        "2d63fc3875c2ed544073c47ef3989c52b8f67e39"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Battle Arena Toshinden URA - Ultimate Revenge Attack (Europe)",
+      "sha1": [
+        "7c9c4326aedaeb1d1f752ca5d2c75836e2ae7f95"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Battle Arena Toshinden URA - Ultimate Revenge Attack (Europe) (Beta) (1996-11-08)",
+      "sha1": [
+        "5ee8da395f943ac95d72c432cee115159d498c9b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Battle Monsters (Europe)",
+      "sha1": [
+        "94b2a6000b23fc076866fb77cdae86856ffcc585"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Battle Stations (Europe) (En,Fr,De)",
+      "sha1": [
+        "8879f2e5dc4587f37e0a15dd5aa33770c7deaa81"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Black Dawn (Europe)",
+      "sha1": [
+        "a8c59009cd1e04f0a17d9cd860afdcd3c0e04e48"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "BlackFire (Europe)",
+      "sha1": [
+        "2d1c288b372c76f1b43d90358edb694be85351d9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Blam! Machinehead (Europe)",
+      "sha1": [
+        "cf3bc91229545e0aef9d6fa6f3b298a75123054e"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Blam! Machinehead (France)",
+      "sha1": [
+        "13e7e7b7462c82083b4d7573762850bdc549e774"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Blam! Machinehead (Germany)",
+      "sha1": [
+        "6e6eee479a9f01436f4dc12f8e32bd4833f0ae29"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Blast Chamber (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "9a86671b07f6db53f23967764146e3cd1435825c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Blazing Dragons (Europe)",
+      "sha1": [
+        "9b2bec69d9fdd7c8a3df7e1d7edfeffb2e3d7e72"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Blazing Dragons (France)",
+      "sha1": [
+        "765663367d7b7a131eb2dab53cb36aadbca6029b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Blazing Dragons (Germany)",
+      "sha1": [
+        "6d47084380ce076f7b4ecd660ebfccd1b460a692"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Break Point (Europe) (En,Fr)",
+      "sha1": [
+        "280e19c6a88943159a1827897f33b35f7e176491"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Bubble Bobble also featuring Rainbow Islands (Europe)",
+      "sha1": [
+        "f5accaa97c8469d8e9648f6d38b1042a4ad8d63b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Bug Too! (Europe)",
+      "sha1": [
+        "f1e6c7a2056a6c05e59e5cc83258fee92e8b9a2e"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Bug! (Europe)",
+      "sha1": [
+        "038c494404c6e8501e49612946d8900fea1abad8"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Burning Rangers (Europe)",
+      "sha1": [
+        "f030e1506c7af176c5f96dfe91fccd1529bee273"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Bust-A-Move 2 - Arcade Edition (Europe)",
+      "sha1": [
+        "9298fabcdd797272c8c993abc81fcdd51a4e7830"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Bust-A-Move 3 (Europe)",
+      "sha1": [
+        "4809bea468f054bb6efb9dc8a71e7a3f639709ba"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Casper (Europe) (En,Fr,De)",
+      "sha1": [
+        "de80bd33ebd7f5e199dc80ea0f92d6b5c3965f21"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Chaos Control (Europe) (En,Fr,De)",
+      "sha1": [
+        "5eeaad5506c2db7945804cb2cca30cebde20caaf"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Chaos Control (Europe) (En,Fr,De) (Beta) (1996-05-29)",
+      "sha1": [
+        "f5f25c949de3c4d38e1bea3304619033a4d89ebd"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Christmas Nights into Dreams... (Europe)",
+      "sha1": [
+        "6074ee59e7a15d2648eb3a7768c708e0cd248ed3"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Clockwork Knight - Pepperouchau's Adventure (Europe)",
+      "sha1": [
+        "6cf7e4c90650bf9f8d2da5b63ac64caa07bcf7d2"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Clockwork Knight 2 - Pepperouchau's Adventure (Europe) (2S)",
+      "sha1": [
+        "a4b6c10b873b3e8083e1543ec8bdccee94f84faf"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Clockwork Knight 2 - Pepperouchau's Adventure (Europe) (3S)",
+      "sha1": [
+        "ed5018abd59fdfa6eab54316923a4a7ed7dc8bd5"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Command & Conquer (Europe) (En,Fr,De) (Disc 1) (GDI)",
+      "sha1": [
+        "4adfd21b5a002382ee1209bde3b4422d925ef68c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Command & Conquer (Europe) (En,Fr,De) (Disc 2) (NOD)",
+      "sha1": [
+        "faa98345d3c5df4351e8fd08c05b01759df34dcd"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Command & Conquer (France) (Disc 1) (GDI)",
+      "sha1": [
+        "971e81dd8225ad3af5bba96df42fd2e5656e9735"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Command & Conquer (France) (Disc 2) (NOD)",
+      "sha1": [
+        "654b4ca4f8ced0bc9168a7a1a48ca855f5ec9dae"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Command & Conquer - Teil 1 - Der Tiberiumkonflikt (Germany) (Disc 1) (GDI)",
+      "sha1": [
+        "a296c91c78f89867284f83262c9b45b3e8beb3c5"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Command & Conquer - Teil 1 - Der Tiberiumkonflikt (Germany) (Disc 2) (NOD)",
+      "sha1": [
+        "3ca614a1108033469c063beb5e7cc3cec6758fb2"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Courier Crisis - The Saga of the Modern Fatalist (Europe) (En,Fr,De,It)",
+      "sha1": [
+        "6e1ca8b7f4af94ef0bf736d2c37e1266ab8ffea8"
+      ],
+      "refresh_rate": "50",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Crimewave (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "856428edf34ef7943dfa08d2eebf3d4dc6ca1ca5"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Croc - Legend of the Gobbos (Europe)",
+      "sha1": [
+        "b06d25a2f381be004e64059f720d4dc6af414a1e"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Crow, The - City of Angels (Europe)",
+      "sha1": [
+        "592e32ba67ca7ebed0d1ff9a8a49e65198d6c6b3"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Crow, The - City of Angels (Germany)",
+      "sha1": [
+        "5457362f9ded991d6b7b80e0311b4dbd7070557e"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Crusader - No Remorse (Europe)",
+      "sha1": [
+        "168a2478d1f7a3a149aa8d9642b075dd231af35c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Crusader - No Remorse (France)",
+      "sha1": [
+        "88001e49f565ff290c03ebfda32ea55889c111cc"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Crusader - No Remorse (Germany)",
+      "sha1": [
+        "d6c5e311c9553d606e29d0fb30ffa7ec19c0c7ae"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Crypt Killer (Europe) (R)",
+      "sha1": [
+        "d932adeca50b7ebefd32109fe4faee03d5cf8eec"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Cyber Speedway (Europe) (RE)",
+      "sha1": [
+        "7eb3f1553d8e16f52e0d1b984988321cbafd2ef3"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Cyberia (Europe) (En,Fr,De)",
+      "sha1": [
+        "0a980d67ed1fb8d758fc2f972204de18a2dd563f"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "D (Europe) (Disc 1)",
+      "sha1": [
+        "a61d6b89022d913cec30a53d7845e885c54771cc"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "D (Europe) (Disc 2)",
+      "sha1": [
+        "34d40b3324e3ec8f3b26f9631e6e817168fb0b58"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "D (France) (Disc 1)",
+      "sha1": [
+        "001498db78f452f653edb5a821277cde88c34bb4"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "D (France) (Disc 2)",
+      "sha1": [
+        "cc978332a4792e64e87acde821b2277624cde622"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "D (Germany) (Disc 1)",
+      "sha1": [
+        "8a259487aa49df939abfb71ced45a10f4dfc2dd6"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "D (Germany) (Disc 2)",
+      "sha1": [
+        "f5d6f3aac5e8f5374bf09fc09e6c7d12afc9e9a0"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Darius Gaiden (Europe)",
+      "sha1": [
+        "dbd3bf93b3e22481a46efd3839fee41fe3885719"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Darius II (Europe)",
+      "sha1": [
+        "2fc7551014521c432a95f827a3a6c5cb7d5def89"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Dark Savior (Europe)",
+      "sha1": [
+        "e307ad6039039c28108e3675b7240df3d2c354a2"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Darklight Conflict (Europe) (En,Fr,De,Es,It,Sv)",
+      "sha1": [
+        "08e36bb42ca2d416fcc2324aff674eee47955082"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Daytona USA (Europe)",
+      "sha1": [
+        "267b18270c1af9e972fdc44ea64411efa4a7557b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Daytona USA (Europe) (1S)",
+      "sha1": [
+        "59e13fd5dc3661780b0b28f46e79eb5e0dfccf43"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Daytona USA (Europe) (2S)",
+      "sha1": [
+        "b2ed5c18b951e53e28abda04b7158a05608cee85"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Daytona USA - Championship Circuit Edition (Europe) (Rev A)",
+      "sha1": [
+        "416976db1decc870e8f1bb5267feeb43db577549"
+      ],
+      "refresh_rate": "50",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Deep Fear (Europe) (Disc 1)",
+      "sha1": [
+        "8169ffe667c6552ca91cf7233499231f45a0b148"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Deep Fear (Europe) (Disc 2)",
+      "sha1": [
+        "34f6d7fa35a1cf1eb13c2ffdc630de5dbeb079e5"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Defcon 5 (Europe)",
+      "sha1": [
+        "cb7c26864a7a1fd9f97de47d8468058e301f1ddb"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Defcon 5 (France)",
+      "sha1": [
+        "8562fdc8ee99786b3af5314d126d1ccdf7ccf9a4"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Destruction Derby (Europe)",
+      "sha1": [
+        "fd627e8d2adcdf7515c69719eeef7f56a5b693fe"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Die Hard Arcade (Europe)",
+      "sha1": [
+        "7249456821d6bdca0f8394d11fb2fff25e7ff32d"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Die Hard Trilogy (Europe) (En,Fr,De,Es,It,Sv)",
+      "sha1": [
+        "dc82aad37b3943d9c758cc4c8b9cf1c991f048de"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Digital Pinball (Europe) (4S)",
+      "sha1": [
+        "92094ec0f22d567b8cf282512bbd630cfdcd6364"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Digital Pinball (Europe) (7S)",
+      "sha1": [
+        "fa95458be2123ee225c84c02c8749936550d1fc7"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Discworld II - Missing Presumed...! (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "4918ab060f0cf857a04cc9efc1ad412161c0e7df"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Doom (Europe) (R)",
+      "sha1": [
+        "f85c0b04fd8ab2b740716ad51167a5f438bd05e5"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Dragon Ball Z - La Grande Legende des Boules de Cristal (France, Spain)",
+      "sha1": [
+        "4fd6de0616463db07be82e742bd691cc99f939ca"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Dragon Force (Europe)",
+      "sha1": [
+        "bdaed5431a4e8f2e7cd73759b3816939a9574dd9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "DragonHeart - Fire & Steel (Europe) (En,Fr,De)",
+      "sha1": [
+        "034b238dba2518b44d0b93acda12593a2791b217"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Duke Nukem 3D (Europe)",
+      "sha1": [
+        "d71089f78c7f076a629bb743f7570570166f8724"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Earthworm Jim 2 (Europe)",
+      "sha1": [
+        "dc92fbab90cf97e7ab0945282af7df077d5ad8a7"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Enemy Zero (Europe) (Disc 0) (Opening Disc)",
+      "sha1": [
+        "58a5564cc34f0dcbace00f8fc73cc53e74a6ea1a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Enemy Zero (Europe) (Disc 1) (Game Disc)",
+      "sha1": [
+        "15223463ef5de3768d291bad6214bda7914a7709"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Enemy Zero (Europe) (Disc 2) (Game Disc)",
+      "sha1": [
+        "6788700a18fe22f5203df78281441165f79f35d0"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Enemy Zero (Europe) (Disc 3) (Game Disc)",
+      "sha1": [
+        "7d312944d6a7e4cdaf956b306dfb7c3bbd0e7c88"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Enemy Zero (USA, Europe) (Disc 0) (Beta) (1997-09-16)",
+      "sha1": [
+        "b652c1ddbbdae3ed8eb2be56e8042ce05f1301ce"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Exhumed (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "6c9f1694b97262500f9e7f77c8820c34085697c2"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "F-1 Challenge (Europe)",
+      "sha1": [
+        "b194eda7821f70edfe96ad92a800b64b8def61b5"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "FIFA - Road to World Cup 98 (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+      "sha1": [
+        "6ab347f515159c06140f53d39740fd282d75c185"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "FIFA - Road to World Cup 98 (France) (En,Fr,De,Es,It,Nl,Sv)",
+      "sha1": [
+        "d11ad8ce2c581ec512e1995ac7130d3330065e89"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "FIFA - Road to World Cup 98 (Germany) (En,Fr,De,Es,It,Nl,Sv)",
+      "sha1": [
+        "aa3b25cd8b745325ea4465a2b6b91eaadc6543b4"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "FIFA - Road to World Cup 98 (Italy) (En,Fr,De,Es,It,Nl,Sv)",
+      "sha1": [
+        "0ff3bda6d251637c143b449b812bc1c50dae74d1"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "FIFA - Road to World Cup 98 (Spain) (En,Fr,De,Es,It,Nl,Sv)",
+      "sha1": [
+        "eca2447f7e910324fedf4828d4fe909afce2972b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "FIFA 97 (Europe) (En,Fr,De,Es,It,Sv)",
+      "sha1": [
+        "f133199101b1ccf0ac09ac20586360e1c3cd5d9c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "FIFA 97 (France) (En,Fr,De,Es,It,Sv)",
+      "sha1": [
+        "b2eaea7afe8a3d4cf6270c3280b30fedf5fe6a45"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "FIFA 97 (Germany) (En,Fr,De,Es,It,Sv)",
+      "sha1": [
+        "3e29c3468f469a7ede774ba39df83ddf38317f2b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "FIFA Soccer 96 (Europe) (En,Fr,De,Es,It,Sv)",
+      "sha1": [
+        "8f051f5df306568132f6508b49721cf741094632"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Fighters Megamix (Europe)",
+      "sha1": [
+        "76474c874a975ccbaef112b974361ee4f528f9f7"
+      ],
+      "refresh_rate": "50",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Fighting Vipers (Europe)",
+      "sha1": [
+        "f5f8dd1528be5ff29c60a7a166e50850997f3d0c"
+      ],
+      "refresh_rate": "50",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Firestorm - Thunderhawk 2 (Europe) (En,Fr)",
+      "sha1": [
+        "69b4c82369b8c2c70d65e953aab75207e016e4a2"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Firestorm - Thunderhawk 2 (Germany)",
+      "sha1": [
+        "26a75da3e578fa6b8c7fe0546c428bec6b90cfc3"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Formula Karts - Special Edition (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "f72e3dd53adb5c6ba9ac6259c92c1c1d101277bc"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Frank Thomas Big Hurt Baseball (Europe)",
+      "sha1": [
+        "8304a3997561ea7ea1d27eb9fba2976e79eedc6c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Frankenstein - Through the Eyes of the Monster (Europe)",
+      "sha1": [
+        "5ebfc53bd340278a10e117372994ab9dd2ac8770"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Galactic Attack (Europe)",
+      "sha1": [
+        "b0177f067fc15383d7c01c00d1eff5ce69141ba9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Galaxy Fight (Europe)",
+      "sha1": [
+        "05a2097b95862b10f30c0055d13073e11f60f9aa"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Gex (Europe)",
+      "sha1": [
+        "bafaf12150fe1244f6328da70b0e7c0573a09065"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Ghen War (Europe)",
+      "sha1": [
+        "3ce47c3bf5aa2d13a474b016e61b1543b31f32f2"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Golden Axe - The Duel (Europe)",
+      "sha1": [
+        "fa7c7e7f0addcbb5e91d2117f6f41c95adf8b85b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Grid Run (Europe)",
+      "sha1": [
+        "be30c0f019672c623e6d722a4d332e46707ec8b1"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Guardian Heroes (Europe)",
+      "sha1": [
+        "3083d255d12483aaafd5d56cd468fdfd345068c1"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Gun Griffon (Europe)",
+      "sha1": [
+        "dc40cf32f82d254ba4c5f3270c60d711b87ca6fb"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Hang On GP '96 (Europe)",
+      "sha1": [
+        "17c6b10a14fba6450bc25bd289cf1f3c75162e7c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Hardcore 4x4 (Europe) (En,Fr,De)",
+      "sha1": [
+        "9ca9f25f5b0bfe7c0244071a20b4e6a5d739b502"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Hebereke's Popoitto (Europe)",
+      "sha1": [
+        "8b2066544d5ef0fc5fc7f823345f94f079b99f31"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Hexen (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "e2ec54eb5cbfe784551a0338927bfeacec409176"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Hi-Octane (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "42792d46c29819a6dbd8318e498660b84c1d4807"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Highway 2000 (Europe)",
+      "sha1": [
+        "0853edb58b1653249957834e59f2e0b6bc06a023"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Horde, The (Europe)",
+      "sha1": [
+        "ccd4e4cc1d0e920f3862b5f0a8e605db9549b721"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Horde, The (France)",
+      "sha1": [
+        "f5fd5d6ea7954842f2132dff3b97e1f14830fd93"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Horde, The (Germany)",
+      "sha1": [
+        "42cda01df4b5b382cfc29cf597e36c767e6fef82"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "House of the Dead, The (Europe)",
+      "sha1": [
+        "a2849b5ed60aef38f4ae07cc59075662797fac9a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Impact Racing (Europe)",
+      "sha1": [
+        "d0d8bb245a962a2fed02e1514701a38e834d2bb8"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "In the Hunt (Europe)",
+      "sha1": [
+        "63f5d2855968eedd6d5afbe64d13408ae35758b3"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Incredible Hulk, The - The Pantheon Saga (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "2ff16e3c9c69176423e2006c1be500d6cef14ecc"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Independence Day - The Game (Europe) (En,Fr,De,Es,It,Sv)",
+      "sha1": [
+        "2f281a7d4613f4ed9820bc162592610a59a5299c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "International Victory Goal (Europe)",
+      "sha1": [
+        "7f175b65beef6569bf8cfde2a43203477db4cac9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Iron Man & X-O Manowar in Heavy Metal (Europe)",
+      "sha1": [
+        "990132789553f4783afdc56a8147febad1b0234d"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Jewels of the Oracle (Europe) (En,Ja,Fr,De)",
+      "sha1": [
+        "8d947594614986593fb52077ad5c53ed2c098d88"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Johnny Bazookatone (Europe)",
+      "sha1": [
+        "b708ecbd42610ac3fd3e9571a5d6954a107ded6c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Johnny Bazookatone (Europe) (Beta) (1995-11-23)",
+      "sha1": [
+        "eaef3f4ba9f2a04df7ee7535e782b63c1ba7087a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Jonah Lomu Rugby (Europe)",
+      "sha1": [
+        "eb9005d1b1fd0d63e08ffb1f2f6643a93ff2ca20"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Jonah Lomu Rugby (France)",
+      "sha1": [
+        "88bd7196d1fd9f4ab6d66a685bb1db0988696986"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Keio Flying Squadron 2 (Europe)",
+      "sha1": [
+        "a2b5ef9d5808dc3aa6b653de02323ddde9c455fd"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "King of Fighters '95, The (Europe)",
+      "sha1": [
+        "11a83c1efa4184a741f12544f14279f47508aa46"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Krazy Ivan (Europe)",
+      "sha1": [
+        "9d2635e0844983c24e195676c4093fe569f4da1e"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Krazy Ivan (Germany)",
+      "sha1": [
+        "0f1a169b22e2f996f74cd428b59aa53b4d02046d"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Last Bronx (Europe)",
+      "sha1": [
+        "88e39478306505c1e72e09210b3602b5c03b372d"
+      ],
+      "refresh_rate": "50",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Loaded (Europe) (En,Fr,De)",
+      "sha1": [
+        "e4eba2ddd3c0d30c856673de6be4792458c53fce"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Loaded (Europe) (En,Fr,De) (Alt)",
+      "sha1": [
+        "0c1a0985ca8cb591dc1e0503f49bd9c7d8dfa9eb"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Lost Vikings 2 - Norse by Norsewest (Europe) (En,Fr,De)",
+      "sha1": [
+        "2e46612d1aed922ce1ded70c5a320fefc049d669"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Lost World, The - Jurassic Park (Europe)",
+      "sha1": [
+        "58407c8967ab718f6a1fe2599c82a3249d8744bb"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Madden NFL 97 (Europe)",
+      "sha1": [
+        "ad7585545abc818c16d0138dc2729417cc3fceed"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Madden NFL 98 (Europe)",
+      "sha1": [
+        "486f07d903823cd1583fb84eee5d44bc1a592bdd"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Magic Carpet (Europe) (En,Fr,De,Es,Sv)",
+      "sha1": [
+        "7737c8690cfb7b52db0d7dd1f7bae9a6f4e0f617"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Manoir des ames perdues, Le (France)",
+      "sha1": [
+        "befd60065fdd7e1dacdb14e723239f62de6f8787"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Mansion de las Almas Ocultas, La (Spain)",
+      "sha1": [
+        "09ce98fb90c08d2499b4c2e50aba7433add269ea"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Mansion of Hidden Souls, The (Europe) (1S)",
+      "sha1": [
+        "d5194c4998060eec0c224e711adefa5a9874120b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Mansion of Hidden Souls, The (Europe) (4S)",
+      "sha1": [
+        "5ced501faf167842f6ea3c98446329465fe1a4eb"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Manx TT SuperBike (Europe)",
+      "sha1": [
+        "f805edfdfac5547adc38c0087c1e4e858c417cd5"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Marvel Super Heroes (Europe)",
+      "sha1": [
+        "1fe7ed02a74643a5da6c26def6403d173e2b373f"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Mass Destruction (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "fd803a036a289ecd6f96e61bbced9183e4a511b6"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Maximum Force (Europe)",
+      "sha1": [
+        "c9c7bd0a0034725a2a581ae748b611aaca792c47"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "MechWarrior 2 - 31st Century Combat - Arcade Combat Edition (Europe)",
+      "sha1": [
+        "b5e8c208812a1d201e0fece73dff356facbca6e6"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Mega Man X3 (Europe)",
+      "sha1": [
+        "ae14e5974dbee963e189a81750489b8b766e8916"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Mighty Hits (Europe)",
+      "sha1": [
+        "3028e1f34d10047a94f4750e6fd9c11c842547d8"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Mortal Kombat II (Europe)",
+      "sha1": [
+        "186f1cb8a692d52a1ea9641fe3b52c37d1723810"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Mortal Kombat Trilogy (Europe)",
+      "sha1": [
+        "5e8a2655601148db265f0f2eceb5c040d299b4c2"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Mr. Bones (Europe) (Disc 1)",
+      "sha1": [
+        "aec8e531f0ed417e86b817522c821475fa35c4f5"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Mr. Bones (Europe) (Disc 2)",
+      "sha1": [
+        "221f15ced6babaac6f919b5549f718c71a1ef22d"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Myst (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "6d6ca305a40ca3130ff61d8c7fe27c38206fa6f5"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Mystaria - The Realms of Lore (Europe)",
+      "sha1": [
+        "88d46882acb8a889e7d6484ac9bf73410f692111"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Mystery Mansion - Das Haus der verlorenen Seelen (Germany)",
+      "sha1": [
+        "a296affc02542ac89a0bdd73457d787901e0b748"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "NASCAR 98 (Europe)",
+      "sha1": [
+        "ff07ade94e6f0de6d749cae5a284c637aef42876"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "NASCAR 98 (France)",
+      "sha1": [
+        "3708a6b6a58dd894526eda38b645a33beee960c8"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "NASCAR 98 (Germany)",
+      "sha1": [
+        "df348ba4d07089453dd42b3f2334dc2b80002b29"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "NBA Action (Europe)",
+      "sha1": [
+        "786e55dca28f317afd0692da6a7f9414c39e5acf"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "NBA Action 98 (Europe)",
+      "sha1": [
+        "b68496463adebf6e4d195a2c9a516dce8148529c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "NBA Jam - Tournament Edition (Europe)",
+      "sha1": [
+        "d04724c07e57c1be977e584b87c72e857b9a3a72"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "NBA Jam Extreme (Europe)",
+      "sha1": [
+        "e1bb3e4144333e0ee373eb73075a63db44c3bbf0"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "NBA Live 97 (Europe)",
+      "sha1": [
+        "159aa6cc39bb66fedc1be66cc8a218d229cdc9c3"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "NBA Live 98 (Europe)",
+      "sha1": [
+        "1788529ad6cc4353256b254fc690736927550813"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "NFL Quarterback Club '96 (Europe)",
+      "sha1": [
+        "3b6a960107a1536f10cbf2aea779efc8dc4bc64c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "NFL Quarterback Club '97 (Europe)",
+      "sha1": [
+        "d7b6fdb1f715b661d7951ff3a3e942744f553840"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "NHL 97 (Europe)",
+      "sha1": [
+        "758435969d1678a02c93f5775d1882ebff30c043"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "NHL 97 (Germany)",
+      "sha1": [
+        "7cafbcaa702897f3fae704a5be009a2d5448e601"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "NHL 98 (Europe)",
+      "sha1": [
+        "443637e99231899c9f73369fef077bd1404afacb"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "NHL All-Star Hockey (Europe)",
+      "sha1": [
+        "c2f63d15066f8ddd3e9ee50f5b5e70fd9dc36c3b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "NHL All-Star Hockey 98 (Europe)",
+      "sha1": [
+        "3669ff68ca57b95f51182e411c4436362bbf9b3d"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "NHL Powerplay '96 (Europe)",
+      "sha1": [
+        "1e6676afd0fd6d0b3f37c9e2b6f52c6d29240cdb"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Night Warriors - Darkstalkers' Revenge (Europe)",
+      "sha1": [
+        "c50855856c471c602c21decebad7d28cdc2852d2"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Nights into Dreams... (Europe)",
+      "sha1": [
+        "f0935a1864538474a143e3ec678021adbc645de0"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Off-World Interceptor Extreme (Europe)",
+      "sha1": [
+        "2e41942a353b5f6998faff63823bb6459f3f0e78"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Olympic Soccer (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "d46b9d1ce3bca4e6030e314042763edd10f4a51f"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Olympic Soccer (Germany)",
+      "sha1": [
+        "1e1019a66ca1821c8875213b4a52c7d1508d0568"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "PGA Tour 97 (Europe)",
+      "sha1": [
+        "fd5db56b6196675a877ba14b931d3e676d57b951"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Pandemonium! (Europe)",
+      "sha1": [
+        "58b13e284784a0dff894829edbd26c3c17e98d80"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Panzer Dragoon (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "3f7e3f7c82a180be006fb9c8570724cfcdf79304"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Panzer Dragoon II Zwei (Europe)",
+      "sha1": [
+        "3c5e633e4d7617b2ff3c9d8c3406969e33524947"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Panzer Dragoon Saga (Europe) (Disc 1)",
+      "sha1": [
+        "0d1593c5873686250b0a13dc7d1445fc8fa724e5"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Panzer Dragoon Saga (Europe) (Disc 2)",
+      "sha1": [
+        "9cdaabec8a60f22fc9214c8a2a2e61442d14f192"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Panzer Dragoon Saga (Europe) (Disc 3)",
+      "sha1": [
+        "95252892a22a487b19bf6e294b40f16d8552acf9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Panzer Dragoon Saga (Europe) (Disc 4)",
+      "sha1": [
+        "825037bf49d2121dc6e2d4bb01fc3341f1493d71"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Parodius (Europe)",
+      "sha1": [
+        "ea8b6632d94724a02eedcf0eefce1ecbb54a8356"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Pebble Beach Golf Links (Europe) (3S)",
+      "sha1": [
+        "c6c65b87604dc221fd326dbcd1296d414fe7b64a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Pebble Beach Golf Links (Europe) (4S)",
+      "sha1": [
+        "6672bf3e2b6cf8c5fdb583d2acabe4c1ea05bd24"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Pinball Graffiti (Europe)",
+      "sha1": [
+        "a7a88206d01a54231bc487c8e74b74589a35a202"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Primal Rage (Europe) (En,Fr,De,Es,It,Pt)",
+      "sha1": [
+        "ca974bd6074039232da9f42f5dfeefe921395abb"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Pro-Pinball - The Web (Europe)",
+      "sha1": [
+        "44ce6633acfc007113aac63302d449ef18a92986"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Quake (Europe)",
+      "sha1": [
+        "92894180d8e2b44c2540b11459e474b645675bcc"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Rampage - World Tour (Europe)",
+      "sha1": [
+        "1346bdaf9b998557114391b300d9509364d116f1"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Rayman (Europe) (En,Fr,De)",
+      "sha1": [
+        "d288c36f17c49c1e48f654f8c473f855b124aecb"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Rayman (Europe) (En,Fr,De) (1S)",
+      "sha1": [
+        "44301585be7c02a15755e7692c85f8c546e8e032"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Rayman (Europe) (En,Fr,De) (6S)",
+      "sha1": [
+        "a85c1ffb6b893dfc4bca47387f59910983de17c2"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Resident Evil (Europe)",
+      "sha1": [
+        "b08a7558baf98c4245d179739a8f51c165cfffb6"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Revolution X - Music Is the Weapon (Europe)",
+      "sha1": [
+        "5ca8ee7ba067e33c28a4dd352fe5b2690f927341"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Revolution X - Music Is the Weapon (Germany) (5S)",
+      "sha1": [
+        "baa6836917746abc0563b04971765639edf4281e"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Rise 2 - Resurrection (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "30ce977dcf222e939d148f138c0fbd83cfbc3f7b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Rise 2 - Resurrection (Europe) (En,Fr,De,Es,It) (Beta) (1996-03-05)",
+      "sha1": [
+        "9fb485da5904caf59fc6e3463c4c8a32a51f3ea6"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Riven - The Sequel to Myst (Europe) (Disc 1)",
+      "sha1": [
+        "28c40e94bc5e943832d1957409ee5dfc5fa0328a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Riven - The Sequel to Myst (Europe) (Disc 2)",
+      "sha1": [
+        "1f2c06117ac4e5b56190d4dcb41e684c0675a3ee"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Riven - The Sequel to Myst (Europe) (Disc 3)",
+      "sha1": [
+        "b441f572e51f8cba93356d99aaf537f1d5b27277"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Riven - The Sequel to Myst (Europe) (Disc 4)",
+      "sha1": [
+        "fbc44259a6bef58a7cf5abb48cc40e47a94fc26f"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Road & Track Presents - The Need for Speed (Europe) (En,De)",
+      "sha1": [
+        "11f03d6299b4d08df9291f010cc21bb8604ac851"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Road Rash (Europe)",
+      "sha1": [
+        "2c0aba3c5644cc4f49d0c8f61ea0d259a798bb56"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Robo Pit (Europe)",
+      "sha1": [
+        "c355ed4ea33b95973b31c2c8919012d4990c89f4"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Robotica - Cybernation Revolt (Europe)",
+      "sha1": [
+        "57bd1ec4a548c7afbce4107c312fad19680b932e"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Saturn Bomberman (Europe)",
+      "sha1": [
+        "77836c39d6d545b3022bd44a893824b237db15dd"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Scorcher (Europe)",
+      "sha1": [
+        "627164c5400e09816339328375ca55bde2f31556"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Sea Bass Fishing (Europe) (En,Fr,De)",
+      "sha1": [
+        "415a1efa233a5dfd068444c5f7897cb3cc318ed2"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Sega Ages Volume 1 (Europe)",
+      "sha1": [
+        "d1f797270b5cf26df0fe3404eed664bf0d0cd09d"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Sega Rally Championship (Europe) (Made in EU)",
+      "sha1": [
+        "de1e5ea48989f3dca4c71fd61beec5691a9cd48e"
+      ],
+      "refresh_rate": "50",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Sega Rally Championship (Europe) (Made in USA)",
+      "sha1": [
+        "9ca8e092f5b7d3ce3322ab2d8daa4242cea83ccd"
+      ],
+      "refresh_rate": "50",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Sega Touring Car Championship (Europe)",
+      "sha1": [
+        "b9b2d92250e3277bb05f623aceb5ffba674e6631"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Sega Touring Car Championship (USA, Europe) (Beta) (1997-08-07)",
+      "sha1": [
+        "a643c4819c58769c10e983e3f963285b66fcea7e"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Sega Worldwide Soccer '98 - Club Edition (Europe) (Beta) (1997-09-12)",
+      "sha1": [
+        "481b414422b364a485aa55c70105a48f56e9ff78"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Sega Worldwide Soccer '98 - Club Edition (Europe) (En,Fr,Es)",
+      "sha1": [
+        "ad3899ad3cdf796c58aac357b335cee09073e60b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Sega Worldwide Soccer '98 - Club Edition (Europe) (En,Fr,Es) (Rev A)",
+      "sha1": [
+        "90c6d7ae9ddc4c98b4d19955927393e525ea5c56"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Sega Worldwide Soccer '98 - Club Edition (Europe) (En,Fr,Es) (Rev B)",
+      "sha1": [
+        "930dfd59ddace0d7c8894cd34f8d5e51fc692b7a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Sega Worldwide Soccer 97 (Europe)",
+      "sha1": [
+        "a46df656eca403734e547d4ccd035b2556229b49"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Sega Worldwide Soccer 97 (Europe) (Alt)",
+      "sha1": [
+        "3edbb905fb05480fe3233cdf085161d6fc488759"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Shellshock (Europe)",
+      "sha1": [
+        "7065a446ae1aa812285421d0ae5815e6d29a2392"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Shellshock (France)",
+      "sha1": [
+        "b065f06eb1efce35a9082b599d517fdacc4f4fe1"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Shellshock (Germany)",
+      "sha1": [
+        "759854968d6fa79e9bdd27c3a38711f70bee8db9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Shining Force III (Europe) (R)",
+      "sha1": [
+        "fc80bb2757519009d5d033367ca3e2c4f63652dc"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Shining Wisdom (Europe)",
+      "sha1": [
+        "0fa07cb8b35204668d868ecac9986777877465ab"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Shining the Holy Ark (Europe)",
+      "sha1": [
+        "7f63d4c908f49de82c858cd7c9ff05541ea5992b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Shinobi-X - Shin Shinobi Den (Europe)",
+      "sha1": [
+        "68814f4b8bc62384353733ef1075ffbe806bb08a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Shockwave Assault (Europe)",
+      "sha1": [
+        "973a1c186ecfaf22f630cca42bcfbb36867caae6"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "SimCity 2000 (Europe)",
+      "sha1": [
+        "ccd8c2ff2bb6f13b9e54a932c2c78f50c9b94521"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Skeleton Warriors (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "ae2e06a1e2f4b974a4d0d51e5ab6eca9147c2ec7"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Sky Target (Europe)",
+      "sha1": [
+        "c1f16c45a3a1aab5a02c3db51ab17251438df97c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Slam 'n Jam '96 featuring Magic & Kareem - Signature Edition (Europe)",
+      "sha1": [
+        "40218bbd28da31950533a357b923dd56afa58cb5"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Sonic 3D - Flickies' Island (Europe)",
+      "sha1": [
+        "d0412905946081c3225bef813461c4dd4a733757"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Sonic Jam (Europe)",
+      "sha1": [
+        "d413a6f4041370d84aed95dc083c0b721c6e0758"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Sonic R (Europe)",
+      "sha1": [
+        "c233dcd8b29f67bf54c43f03396779d94a329142"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Soviet Strike (Europe)",
+      "sha1": [
+        "4011b29e7cf5a19fc7f70b45026ad7d37c84820a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Soviet Strike (France)",
+      "sha1": [
+        "211f1db153b98df5fdce5f5edea405da8e61e794"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Soviet Strike (Germany)",
+      "sha1": [
+        "0cc901251a49c515a674a56d508870b953c41ef5"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Soviet Strike (USA, Europe) (Beta) (1996-08-30)",
+      "sha1": [
+        "2646db3a1b2ddc3be448874b250395ea52f549d9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Space Hulk - Vengeance of the Blood Angels (Europe)",
+      "sha1": [
+        "6ab13ea7d17a81b7d508260da30403478d8be31e"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Space Jam (Europe)",
+      "sha1": [
+        "1cc57018a9a0f0229dfa75053064018b37708d85"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Spot Goes to Hollywood (Europe)",
+      "sha1": [
+        "921e6e19824473e8bbcc7772272ef11ce791ede0"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "StarFighter 3000 (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "0671866361bddb8a0c9d31c123b806c1ed0f47b2"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Steep Slope Sliders (Europe)",
+      "sha1": [
+        "452d7b2c5a1ed0785b8b7487dd2c65fb3bce8ee0"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Story of Thor 2, The (Europe)",
+      "sha1": [
+        "7701b187cfd8cc9841d2e786a893ce361c9ad018"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Street Fighter - The Movie (Europe) (2S)",
+      "sha1": [
+        "7d49430227267b6a404c4734a66090195f7906ab"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Street Fighter - The Movie (Europe) (4S)",
+      "sha1": [
+        "e79e39bc0ffcc3c0bcbd9813072541cfa4b07980"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Street Fighter Alpha - Warriors' Dreams (Europe)",
+      "sha1": [
+        "a676980c5162fbd631b8077a7c630bbe40e436af"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Street Fighter Alpha 2 (Europe)",
+      "sha1": [
+        "5974818c858e3ee76247309bd6242051f7ab1211"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Street Fighter Collection (Europe) (Disc 1) (R)",
+      "sha1": [
+        "3bf91b24f59bc5d3274aa0e45b2c51ce6d800ea5"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Street Fighter Collection (Europe) (Disc 2) (R)",
+      "sha1": [
+        "9d03ac75bb1fab71a40ecc2a33b6102adb8affa7"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Street Racer (Europe)",
+      "sha1": [
+        "2d40ab30ae61d5cb3e41f028c38d50ea5fd6d582"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Striker 96 (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "90b84e201fa33c4d6166f1e2b8375a6e9d2c002e"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Super Puzzle Fighter II Turbo (Europe)",
+      "sha1": [
+        "b84c899f4fcc9f8c503252ed3a7e042194a6768c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Swagman (Europe) (En,Fr,De)",
+      "sha1": [
+        "29acdf676510c581a633907cb72f026dc9b50e71"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Tempest 2000 (Europe)",
+      "sha1": [
+        "e14b8f1f12ada89336e142eabb4852d649c9eb36"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Terry Pratchett's Discworld (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "2d3877040ee10278170b397b94d842725f043ff3"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Tetris Plus (Europe)",
+      "sha1": [
+        "a637b573984151a46953785ed25f855f981c4d69"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Theme Park (Europe) (En,Fr,De,Es,Sv)",
+      "sha1": [
+        "981fad58b037fe15cb20710afa0aa6a318720906"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Three Dirty Dwarves (Europe)",
+      "sha1": [
+        "a4d8e33806d86f077e1ddfad00df3bbafe49bef9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Tilt! (Europe) (En,Fr,De)",
+      "sha1": [
+        "d69f9be1add2d26d0fff6ab16403914895a64250"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Titan Wars (Europe)",
+      "sha1": [
+        "145e935b64ad2990c885eb7310c1592f4eb9271b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Tomb Raider (Europe)",
+      "sha1": [
+        "e163871b390380f809579a5a9d82659eaa874000"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Torico (Europe) (Disc 1)",
+      "sha1": [
+        "4adf3e74312611fb4e4c9f8b0820412c9a122286"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Torico (Europe) (Disc 2)",
+      "sha1": [
+        "62c0209d62a2e624699acb64f12b5a6aeee706b3"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Trash It (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "681ffcdb5495e7ab79452f6811731770a2c92089"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "True Pinball (Europe)",
+      "sha1": [
+        "c2d2f8d5483a97907fd4496cccb963291dc8b8e3"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Tunnel B1 (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "e006d3d7a37f838f0eeccdd5984c44642ce898bb"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "UEFA Euro 96 - England (Europe) (En,Fr,De,Es,It,Pt)",
+      "sha1": [
+        "5a20182322286b4a967025aa143c1f5fe6e2f9e9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Ultimate Mortal Kombat 3 (Europe)",
+      "sha1": [
+        "7d39ea016e2e440e8bf66ce899f2e292fd6b69cb"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Ultimate Mortal Kombat 3 (Europe) (Rev A)",
+      "sha1": [
+        "ba71a0a7a66948b0f9875e13a137660ca452714c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Valora Valley Golf (Europe)",
+      "sha1": [
+        "8a219325c84e0da73f89fe32b2b9c605fdaef441"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Victory Boxing (Europe)",
+      "sha1": [
+        "d7ad042c09fe21252a7dbf43490a564df3b534b2"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Virtua Cop (Europe)",
+      "sha1": [
+        "ba86058fb2feb383e791b990ef3bff680e6a147d"
+      ],
+      "refresh_rate": "50",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Virtua Cop (Europe) (2S)",
+      "sha1": [
+        "70a51614e46d263632cee88a024ce0c79a554cca"
+      ],
+      "refresh_rate": "50",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Virtua Cop (Europe) (4S)",
+      "sha1": [
+        "78cadf74176841ccb1e7de099985d9780caf0c9b"
+      ],
+      "refresh_rate": "50",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Virtua Cop (Europe) (7S)",
+      "sha1": [
+        "ccbc0d8151ad9e966bebc7f52ea9209b306a98be"
+      ],
+      "refresh_rate": "50",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Virtua Cop 2 (Europe)",
+      "sha1": [
+        "b685869675b0333409c7fe79bb8ef98a4b8ba2c7"
+      ],
+      "refresh_rate": "50",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Virtua Fighter (Europe) (Made in EU)",
+      "sha1": [
+        "34d136855da697f3b4f0298efea6dee413c82f4a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Virtua Fighter (Europe) (Made in USA)",
+      "sha1": [
+        "09be47e1aac86fb8135cd33d954ce33ad7131bfd"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Virtua Fighter 2 (Europe) (Made in EU)",
+      "sha1": [
+        "5e75c970cb2a18338363467fe0fda8fcc902aa60"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Virtua Fighter 2 (Europe) (Made in USA)",
+      "sha1": [
+        "b00ea03f2854960437c707a18dcfac280c3f32a9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Virtua Fighter 2 (Europe) (Rev A) (Made in EU)",
+      "sha1": [
+        "82e2e48ba7c712fc4287ef06306fd6f9c7a776eb"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Virtua Fighter 2 (Europe) (Rev A) (Made in USA)",
+      "sha1": [
+        "e2cae4e207e392c54f291d67f533ae4ffef054c9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Virtua Fighter Kids (Europe)",
+      "sha1": [
+        "d22cd73466ad8874dcc65e6b9551c106b6e5e89b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Virtua Fighter Remix (Europe)",
+      "sha1": [
+        "c9356db1d33bc1e9d94654ded7418e1621bb8615"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Virtua Racing (Europe)",
+      "sha1": [
+        "5b7fcb6b316cd65412820d5d5297ba24d6e50bf6"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Virtual Golf (Europe)",
+      "sha1": [
+        "273bccb5b0aa6e87930f0dfd2495632a652dc439"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Virtual Hydlide (Europe)",
+      "sha1": [
+        "9b4b765ab6bcb7974146c1fadf8535670659a338"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Virtual On - Cyber Troopers (Europe)",
+      "sha1": [
+        "e4434ae845acb6eb4effbd19777adcb3303f9976"
+      ],
+      "refresh_rate": "50",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Virtual Open Tennis (Europe)",
+      "sha1": [
+        "1c1d62973d1a8951cd8f268e0944cdfe66d8e6e1"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "WWF In Your House (Europe)",
+      "sha1": [
+        "2e4434c17ed801d591fda387c8326e45e3a883d4"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "WWF WrestleMania - The Arcade Game (Europe)",
+      "sha1": [
+        "59e31e343ad71eb09340aa8ab155b6881ba194a3"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "WarCraft II - The Dark Saga (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "ad772dddfe743adc28f4cf5b1e462240d936b340"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Whizz (Europe)",
+      "sha1": [
+        "a75d5fafe9483464564dcc91aea57d35f1df88dd"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Wing Arms (Europe)",
+      "sha1": [
+        "2e11476b067e71f533fa36718722d456fe250247"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Winter Heat (Europe)",
+      "sha1": [
+        "ce6b493a5d611cb43b39479f84aaab1583c7f9fa"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Wipeout (Europe)",
+      "sha1": [
+        "ced6a02db9e74e2721decf13f6e056e4e79e6229"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Wipeout 2097 (Europe)",
+      "sha1": [
+        "b248b3812e6cdee91040906d99c492a1846d418c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "World Cup Golf - Professional Edition (Europe) (1S)",
+      "sha1": [
+        "c1bb978cf418126a3cc4a334362bc133bec9aee1"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "World Cup Golf - Professional Edition (Europe) (3S)",
+      "sha1": [
+        "91ecfef25f6f228977b23f63cffd251bd54beff1"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "World Cup Golf - Professional Edition (France)",
+      "sha1": [
+        "d9219be2dcab5ad8d006b1912981505ec8c3b639"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "World Cup Golf - Professional Edition (Germany) (Rev A)",
+      "sha1": [
+        "346ca52a0e075c2fe3b9af6169e83ac470bed7eb"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "World League Soccer '98 (Europe)",
+      "sha1": [
+        "7dc6359880e2a5860c432690a35bd8c4dd753e94"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "World Series Baseball (Europe)",
+      "sha1": [
+        "4c545019749452f641f85264076e8da89a99405f"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "World Series Baseball II (Europe)",
+      "sha1": [
+        "e2b5f2b4440dba22238b6611e3243a6361f0b989"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Worms (Europe)",
+      "sha1": [
+        "192f0100e64271fbb49bc79b48f31261b06d3f0e"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "X-Men - Children of the Atom (Europe) (2S)",
+      "sha1": [
+        "1b44872fb227c771862bcd854e96ba42a81dcc7c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "X-Men - Children of the Atom (Europe) (3S)",
+      "sha1": [
+        "f7f22eb6648f097cb6deb0ae5929c1bf366c5792"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    },
+    {
+      "name": "Z (Europe)",
+      "sha1": [
+        "60ff9be82393d04b4b0bc7fe1be4f1288f6acf3b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "tumblr.com/randomisedgaming complete European Saturn 60Hz guide, snapshot 2026-12-13 (archive capture 2024-05-22, tested on hardware); 60 Hz counts when forcing holds, Full PAL optimisation and unplayable notes stay 50"
+    }
+  ]
+}
