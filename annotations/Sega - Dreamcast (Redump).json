@@ -1,0 +1,2984 @@
+{
+  "version": "2026-12-13",
+  "system": "Sega - Dreamcast",
+  "group": "Redump",
+  "video_standard": true,
+  "releases": [
+    {
+      "name": "18 Wheeler - American Pro Trucker (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "4f4ca7a2bd6e466360784fda6c46daa14d05041a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "4 Wheel Thunder (Europe) (En,Fr)",
+      "sha1": [
+        "9fc0a36096bf09ba4133e5bb955e57f9be6843f7"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "90 Minutes - Sega Championship Football (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "d974f043e0991b5e93b2f9e1d09b0075f72db832"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Action Replay CDX Version 3.0 (France) (Unl)",
+      "sha1": [
+        "d14742c96888c3f15fa64e286984f91de278383c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "AeroWings (Europe) (En,Fr,De)",
+      "sha1": [
+        "bbd1c7cd71c97afdc151a2003b1327c38e79e487"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "AeroWings 2 - Airstrike (Europe) (En,De)",
+      "sha1": [
+        "507152a9bc7dd5a1ae7548c7d97f9c598ea7c5e2"
+      ],
+      "refresh_rate": "50",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Alone in the Dark - The New Nightmare (Europe) (Disc 1)",
+      "sha1": [
+        "050321544e23e3d9be6e5903ebefcac0271d395e"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Alone in the Dark - The New Nightmare (Europe) (Disc 2)",
+      "sha1": [
+        "a166bcfe509459e0d4a556e3c2dd4a94510f5c91"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Alone in the Dark - The New Nightmare (France) (Disc 1)",
+      "sha1": [
+        "945dbd557641a4c010123b8f1c0b645108f98211"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Alone in the Dark - The New Nightmare (France) (Disc 2)",
+      "sha1": [
+        "4b9bb27637172cd40f429a60797a3dd293d11389"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Alone in the Dark - The New Nightmare (Germany) (En,De) (Disc 1)",
+      "sha1": [
+        "1937660ec39f477c79f51c77a697a697f499d4a0"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Alone in the Dark - The New Nightmare (Germany) (En,De) (Disc 2)",
+      "sha1": [
+        "a123d7f2722d3a12bda41126e08434426b8cc9c9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Aqua GT (Europe) (En,Fr,De)",
+      "sha1": [
+        "4b3c713a8e2964999162fe2f4b2d7422484f9ee9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Army Men - Sarge's Heroes (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "0d2df0c26a8dd05ff8b6c289a932e3e5547d3144"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Bangai-O (Europe) (En,Fr,De)",
+      "sha1": [
+        "6622b618674e5e9e2d548b878a2475ab5ac9d95d"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Blue Stinger (Europe)",
+      "sha1": [
+        "d90542bb47cb94edb320eb36fee7fdef65e8dac3"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Blue Stinger (France)",
+      "sha1": [
+        "7139b1fe33891229342b4cbeaf88608ac19bc311"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Blue Stinger (Germany)",
+      "sha1": [
+        "1ccfb3eaa40e99ad8b7357a4ed51182e08802d90"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Buggy Heat (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "9d9597917be21207d5a41d9daf53ab8d1d298a96"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Bust-A-Move 4 (Europe)",
+      "sha1": [
+        "7ed87d3b87bfacb3524d55662880307d56281536"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Caesars Palace 2000 - Millennium Gold Edition (Europe)",
+      "sha1": [
+        "c591d20baa7e6fed8b4c3febc7672bc3f4adf160"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Cannon Spike (Europe)",
+      "sha1": [
+        "e25ebe8e240de5b338d0a1fb91da939901fbb777"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Capcom vs. SNK (Europe)",
+      "sha1": [
+        "864045cd3b257a738474896e655cd7777e2efb59"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Carrier (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "8816c1009c0c0d34c79a2fb441309f0fcb6b22b5"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Championship Surfer (Europe) (En,Fr,De) (Beta) (2000-10-24)",
+      "sha1": [
+        "467963185f083004ff649d8e1b5c5101d02429b8"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Championship Surfer (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "96dd2e127eb8eb27df83f3761ef902afd8a27a5d"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Charge 'N Blast (Europe)",
+      "sha1": [
+        "c32ffff1a1d4fc7e504be78f951dea3ab17648da"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Chicken Run (Europe) (Fr,De,Es,It)",
+      "sha1": [
+        "aaf1bad40660336e7bd06c426c9f10da03dc5806"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Chicken Run (UK)",
+      "sha1": [
+        "2b362c8b6687997a904c503c5dedb0c8bc5bbb6f"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "ChuChu Rocket! (Europe) (En,Ja,Fr,De,Es)",
+      "sha1": [
+        "911b637f78340b52992848d80e466ebec2fd58a6"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Coaster Works (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "2a5b800e1f85e01b3289c48b40da188f235f3bae"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Confidential Mission (Europe) (En,Ja,Fr,De,Es)",
+      "sha1": [
+        "020dfa09fd9348ff183d5299a02eb1201252765a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Conflict Zone (Europe) (En,Fr,De)",
+      "sha1": [
+        "c1e017b32cb4843a4cf9a987a1790962c08488a1"
+      ],
+      "refresh_rate": "50",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Crazy Taxi (Europe) (En,Ja)",
+      "sha1": [
+        "69c9229e4b67a88237061afc5a49d3ea61529f8f"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Crazy Taxi 2 (Europe) (En,Ja,Fr,De,Es)",
+      "sha1": [
+        "1b0b46404034ee26f9887186848e6ac804b9a1f7"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dave Mirra Freestyle BMX (Europe)",
+      "sha1": [
+        "8fe0958dd1db3f29f1a7f30dbfd6b63dc0dd4408"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Daytona USA 2001 (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "52ead498efa314aecd4c677530b5c2333254482d"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dead or Alive 2 (Europe)",
+      "sha1": [
+        "83e84b5052da474c9def8a50e9b09ffb3f04f162"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dead or Alive 2 (Europe) (Beta) (2000-03-10)",
+      "sha1": [
+        "b5d2425864cb0d519d55fe9ea6485663086b3b36"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Deadly Skies (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "fef0215aba5fd6a5dd302e38cc2810b1bcdbd598"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Deep Fighter (Europe) (En,It) (Disc 1)",
+      "sha1": [
+        "9b03e75e53c59ff04c768f3fe04bf5fd69ac71f2"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Deep Fighter (Europe) (En,It) (Disc 2)",
+      "sha1": [
+        "73fc68b5cd926cff40f29696bc2cdb44f2f2e175"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Deep Fighter (France) (Disc 1)",
+      "sha1": [
+        "b41d7ce88f8d7137b7531b2ed150d426d972787f"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Deep Fighter (France) (Disc 2)",
+      "sha1": [
+        "ccf5ffa34e3b538a8bc66e320f2d83cb207cbece"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Deep Fighter (Germany) (Disc 1)",
+      "sha1": [
+        "0077ad378f9a9ac83ac202a7aa12a839c05669b1"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Deep Fighter (Germany) (Disc 2)",
+      "sha1": [
+        "ad1f35838fca5f7a3559518ebf2ae5bd6116a47c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dino Crisis (Europe)",
+      "sha1": [
+        "d3e8a69b18c13a71f51f977d8e0294e95ad242fb"
+      ],
+      "refresh_rate": "50",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dino Crisis (France)",
+      "sha1": [
+        "4aafee389d319047fb7e4e68cecbc4c13b8a6d1d"
+      ],
+      "refresh_rate": "50",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dino Crisis (Germany)",
+      "sha1": [
+        "1ea2dda91b8bd28fa8d3b80ad2939ae9d703f15f"
+      ],
+      "refresh_rate": "50",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dino Crisis (Italy)",
+      "sha1": [
+        "869e93d6450cbc3dafd4b19a303b7ad364f093c0"
+      ],
+      "refresh_rate": "50",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dino Crisis (Spain)",
+      "sha1": [
+        "cb46c92c7a03c9900cd62898cad5c632264e4ff8"
+      ],
+      "refresh_rate": "50",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Disney's 102 Dalmatians - Puppies to the Rescue (Europe) (Fr,De,Es,It)",
+      "sha1": [
+        "ec846b757c74074ff33fd11e0eea554c8b5c2dd8"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Disney's 102 Dalmatians - Puppies to the Rescue (UK)",
+      "sha1": [
+        "725517f273b212b640d1b5a03965cbc78d497730"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Disney's Dinosaur (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "99f2401e7b94f5dbb07cfdeec4fc3f14e66ddc39"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Disney's Dinosaur (Europe) (En,Fr,De,Es,It) (Beta) (2000-10-05)",
+      "sha1": [
+        "1f993b2d825be4883638fdd23d1f54fb848ddf4e"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Disney's Donald Duck - Quack Attack (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "5063eee4412f565e17cfe3701a199c6b5b69d39e"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Disney-Pixar Buzz Lightyear of Star Command (Europe)",
+      "sha1": [
+        "31e5a31bf9001f346b41f9d0c0973c3ace31da8a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Disney-Pixar Captain Buzz Lightyear - Star Command (Germany)",
+      "sha1": [
+        "838ff5ea51d3bcf931498dc3c0abe3a764f7963a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Disney-Pixar Les Aventures de Buzz l'Eclair (France)",
+      "sha1": [
+        "7c2c1591943a837fdec50dc6f920ad3f56a363c3"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Disney-Pixar Toy Story 2 - Buzz Lightyear eilt zur Hilfe! (Germany)",
+      "sha1": [
+        "7912e1ee0966d0e0386c461635a7cfa3bf2cd432"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Disney-Pixar Toy Story 2 - Buzz Lightyear to the Rescue! (Europe)",
+      "sha1": [
+        "9eed866f363aa7ad4122b9bde38e25e79999635b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Disney-Pixar Toy Story 2 - Buzz l'Eclair a la rescousse ! (France)",
+      "sha1": [
+        "ce2058d2fe15c20637d62ffd91e091c7f1a2d586"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dragon Riders - Chronicles of Pern (Europe)",
+      "sha1": [
+        "4cd975fa2cb68d6d25c35c1bc18cc65e06fc128b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dragons Blood (Europe) (En,Fr,De)",
+      "sha1": [
+        "e3d09de31cc3ce08ec9dcf49ab8e9a99a4d9286b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dreamkey (Australia)",
+      "sha1": [
+        "c360a425f11e86278820aad41245af05691aa990"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dreamkey (Europe)",
+      "sha1": [
+        "1e72131122612d1cb1d10d2a1faf6ad103c29bcc"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dreamkey (Europe) (Rev B)",
+      "sha1": [
+        "edd94a06efa0908d05f36f1f28594c7b407f3309"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dreamkey (France)",
+      "sha1": [
+        "de20d6be2b252fbd9aa920e49cb16c3e38bf004c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dreamkey (France) (Rev A)",
+      "sha1": [
+        "f5a73913fba6ddf1acaf3ed800e33f15c92ca834"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dreamkey 3.0 (Europe) (En,Fr,De,It)",
+      "sha1": [
+        "9b02c396ff40d2b22a8f498b243b5c98ea7251fd"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dreamkey 3.1 (Portugal)",
+      "sha1": [
+        "d8598245ae9359f97af75aa5915f840d3e58b923"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dreamkey 3.1 (Spain)",
+      "sha1": [
+        "005cf090e6a09b272f485584db03b6e6321fd368"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dreamkey Versao 2.0 (Portugal)",
+      "sha1": [
+        "eb53d0fa73d492f4faef36acadfdfe0c48d3c277"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dreamkey Version 1.5 (Europe)",
+      "sha1": [
+        "e6027711bf5e486ce72b876204bd09ae0c85637c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dreamkey Version 1.5 (France)",
+      "sha1": [
+        "5195c630ebf12e16181ac4e4f692d85439f402de"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dreamkey Version 1.5 (Spain)",
+      "sha1": [
+        "f8e65ac9f9296fc34cd8a00ef873d963754e33b3"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dreamkey Version 2.0 (Europe)",
+      "sha1": [
+        "b04f6dd26a474ee29fad9061c406a35995c21f18"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dreamkey Version 2.0 (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "32aa7090d913d9b0ef5cb8f971bb93645d72e24d"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Ducati World (Europe) (En,Fr,De,It)",
+      "sha1": [
+        "6855f59b1f0e9d96f83503a3db66f74785318580"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dux (Europe) (Unl)",
+      "sha1": [
+        "e752c028a366c6773f5f3c43179389ab706174f3"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dux Version 1.5 (Europe) (Unl)",
+      "sha1": [
+        "aebb78ef474a16ba18c36f1b7771ffaa2b9691bf"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Dynamite Cop (Europe)",
+      "sha1": [
+        "00676d4e80dae3eb01ac72addb52388bc9782447"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "ECW Anarchy Rulz (Europe)",
+      "sha1": [
+        "38fa3bde77f07b15db5a82e9ee162875fdca4e32"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "ECW Hardcore Revolution (Europe)",
+      "sha1": [
+        "c808d76048076cf4f763595a069b3015ce18536a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "ECW Hardcore Revolution (Germany)",
+      "sha1": [
+        "2f6944aeec6a696631d6f8675753f2d204d05b2c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "ESPN International Track & Field (Europe) (En,Fr,De)",
+      "sha1": [
+        "e44cd249f7bc3520892743e067d781063daa3405"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Ecco the Dolphin - Defender of the Future (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "089343421f715b3a2a6fd8af829d55495031c32a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Elansar (Europe) (En,Fr,De,Es) (Unl)",
+      "sha1": [
+        "1776fda8bab0dbd221d8b78d341f469a14f33e4a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Equalizer Xtreme (France) (Unl)",
+      "sha1": [
+        "939b615b8e88cbdbda85a158964719ec44f02f5d"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "European Super League (Europe) (En,Fr,De,Es,It,Pt)",
+      "sha1": [
+        "ceab6fdd5f858103de94acb7ea18f0c7c93d388b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Evil Dead - Hail to the King (Europe)",
+      "sha1": [
+        "4cf57cfad1a673a25144b6fe7b80c99b78bc194e"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Evil Dead - Hail to the King (France)",
+      "sha1": [
+        "8aa0efcf4bfc38728113a8367d8268ba8b8fb2f1"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Evil Twin - Cyprien's Chronicles (Europe) (En,Fr)",
+      "sha1": [
+        "dc02f1291a7729ecd8f1d7f4dddb72cde0bc90a7"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Evil Twin - Cyprien's Chronicles (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "200bdd65a6a00e47124b1de7c032fbd673bef64e"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Evolution - The World of Sacred Device (Europe)",
+      "sha1": [
+        "aa514235735405c0671e34a066c76a8e516670c1"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Evolution 2 - Far Off Promise (Europe)",
+      "sha1": [
+        "a66881f12afd8f14f87a3214df508bab8d27f099"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Exhibition of Speed (Europe) (En,Fr,De,Es,It,Nl)",
+      "sha1": [
+        "1dbdf5794cb7cd553f092f48ae5aea6521a705d2"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "F1 Racing Championship (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "22999080862fa6520674f923289125520bb8ceab"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "F1 World Grand Prix II for Dreamcast (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "dbee225d9164c0da94333f8fde293f50e5b6c011"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "F1 World Grand Prix II for Dreamcast (Europe) (En,Fr,De,Es,It) (Beta) (2000-07-26)",
+      "sha1": [
+        "e91c58bf8aaa69bfb075c00d9ad97a9e42842e05"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "F1 World Grand Prix for Dreamcast (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "95957d1d5fc570a42795d52b6174b3cbc6d32b1a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "F355 Challenge - Passione Rossa (Europe)",
+      "sha1": [
+        "4b8af107b0cc7d4fcf1bfb1c892841d530af5d9d"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Fast Striker Ver. 1.5 (Europe) (Unl) (Rerelease)",
+      "sha1": [
+        "cd0d4f0dfd849648afbd20b62deed4d22183b11c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Fighting Force 2 (Europe) (En,Fr)",
+      "sha1": [
+        "b6b2e6baad86063a4b2ffe6a8fc8687c54d38c1d"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Fighting Force 2 (Europe) (En,Fr) (Beta) (1999-12-20)",
+      "sha1": [
+        "55ebab5d7184b73239c0fe2c16adb9ebc05e612d"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Fighting Force 2 (Germany)",
+      "sha1": [
+        "1c39a09ff81163a125dd71f60ed3ccd1670d9370"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Fighting Vipers 2 (Europe) (En,Ja,Fr,De,Es,It)",
+      "sha1": [
+        "afa1eb5d622a0b62aedc59f8f153fc9dd5f5d9ef"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Fighting Vipers 2 (Europe) (En,Ja,Fr,De,Es,It) (Beta) (2000-12-26)",
+      "sha1": [
+        "3fb01ae8139c67be24ba28108bd1a28199682db4"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Flintstones, The - Viva Rock Vegas (Europe) (En,Fr,De,Es,It) (Proto) (2001-09-19)",
+      "sha1": [
+        "45e4bc8765d73d285cf22c37e73895411f8807f5"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Floigan Bros. - Episode 1 (Europe)",
+      "sha1": [
+        "0db79a10d5e099e972906700133f636f55220cc8"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Freestyle Scooter (Europe)",
+      "sha1": [
+        "e84fe7813591639a231091d9e3ee836c378268e9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Fur Fighters (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "82aa3d60e6d2be552fc07a1de65e7d17dd35b8f0"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "GK - Giant Killers (Europe)",
+      "sha1": [
+        "8e9bf5a8e8b9558da54cd2ac164068d73f2ba3b9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Gauntlet Legends (Europe) (En,Fr,De)",
+      "sha1": [
+        "ac76e839a1021a4f030726ae5c4870899c0a196a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Ghost Blade (Europe) (Unl) (Limited Edition)",
+      "sha1": [
+        "71f0c649b5fc88528fda22c0c82397dc55b0f29e"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Giant Killers (Europe) (Beta) (2001-01-09)",
+      "sha1": [
+        "9d6b56c745ced0ee46464eafc2ed665f9f2e6142"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Giant Killers (Europe) (Beta) (2001-01-31)",
+      "sha1": [
+        "6403c80d2c0024d9695783a3927591d773fac746"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "GigaWing (Europe)",
+      "sha1": [
+        "002481ca45973a86ad1cbd608f8bc6514392c9c9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Grand Theft Auto 2 (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "37bf1c9d6875edcb45a328286f1f9c391f5c1166"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Grand Theft Auto 2 (France)",
+      "sha1": [
+        "fce3f8c8836298225d1a7078e64ae324ceab003e"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Grandia II (Europe)",
+      "sha1": [
+        "6b0f1e4eddfc7a8ed8bae835478e9c05c195621f"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Grinch, The (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "644e4c4aa17a119b21f053eae7f50b6ca4985b99"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Gunbird 2 (Europe)",
+      "sha1": [
+        "e91a4069a474e3760d5389982676c9dd43438657"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Gunlord (Europe) (Unl)",
+      "sha1": [
+        "f1c3a46c2ab9f32d9acadc6621bcf1978e37d4f8"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Headhunter (Europe) (En,Fr,De,Es) (Disc 1)",
+      "sha1": [
+        "1187d8328dcccfacf93e3b57806565b7e15a066d"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Headhunter (Europe) (En,Fr,De,Es) (Disc 2)",
+      "sha1": [
+        "f240e9dc5cead19674c030c377bda2fc425ad8da"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Heavy Metal - Geomatrix (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "50a509799e391b7e011febe006de7497b9e0c6fc"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Hermes (Europe) (Unl)",
+      "sha1": [
+        "44362528380aaa76b669451ed3ce505f07218212"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Hidden & Dangerous (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "316374fef72f5dd5308e45157d1c8000cb6760a6"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "House of the Dead 2, The (Europe)",
+      "sha1": [
+        "103cb8fb7a04f8e5b00b0c177820a71fe1274e25"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Hydro Thunder (Europe)",
+      "sha1": [
+        "022de5454a1a5ef500050ae4939d3606dcd287f1"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Incoming (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "fe1336f08411ba8ee8610caac49ada6dd006e3b2"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Iron Aces (Europe)",
+      "sha1": [
+        "1434ac45db39904a53d9497236dd3b627efaf8ee"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Jeremy McGrath Supercross 2000 (Europe) (En,Fr,De)",
+      "sha1": [
+        "0d40087000507b714c5a5795701ca48797903ca3"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Jet Set Radio (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "7113405e54ab2b050d30458966f7b414ef723a83"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Jimmy White's 2 - Cueball (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "ccf2ccd9fd556029deaff816e324581eca4b0143"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "JoJo's Bizarre Adventure (Europe)",
+      "sha1": [
+        "ef38bbc12be0dc3eb01827d34a8418c9c6b8e1e7"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "KISS Psycho Circus - The Nightmare Child (Europe)",
+      "sha1": [
+        "04ddcf5f010d9e9d763fd73be8beceb720e9ba83"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Kao the Kangaroo (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "d9b2807d37913c68b2d7e619624aa5d3197c6d7d"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Last Hope (Europe) (Unl)",
+      "sha1": [
+        "285e48962aa3a2d5c0edfdfd18f28c3238f93925"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Last Hope - Pink Bullets (Europe) (Unl)",
+      "sha1": [
+        "0fed7aa273e0fbf431585291cf4ceaf8e39d8eeb"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Le Mans 24 Hours (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "0f29efee884df6e3873c2bae8bd76c1d6bb9cb46"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Legacy of Kain - Soul Reaver (Europe)",
+      "sha1": [
+        "6fa3e259bd3ada021a194b29975bc4ede43b0316"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Legacy of Kain - Soul Reaver (France)",
+      "sha1": [
+        "a02738dc336b825cdceaded6d3efdce8dc6de4a8"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Legacy of Kain - Soul Reaver (Germany)",
+      "sha1": [
+        "dab49afe6d436cffffc268a62300bce6a7d28713"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Legacy of Kain - Soul Reaver (Italy)",
+      "sha1": [
+        "a0b61d5eba41ce5eda4824919944e31663ce90d9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Legacy of Kain - Soul Reaver (Spain)",
+      "sha1": [
+        "386da5a32184dcaf121aff398e0954a907196651"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Leona's Tricky Adventures (Europe) (Unl)",
+      "sha1": [
+        "8611af78725a4d91e6e28cfab464abb0bc2b16e1"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Looney Tunes - Space Race (Europe) (En,Fr,De,Es,It,Nl)",
+      "sha1": [
+        "910e083b4aa4741e3f5d99901ad9997ddaadd608"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "MDK2 (Europe) (Beta) (2000-03-05)",
+      "sha1": [
+        "daa736a09e0154f3a27c74c8071b81ca984ac6d8"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "MDK2 (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "6f69801a9cf19a827617cea72ff1eefd3296e93a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "MP3 DC - Use MP3 Audio CD's on Your Dreamcast (Europe) (Unl)",
+      "sha1": [
+        "cdd2f33c59622bd6c1e4e1de8c23120ebdf74448"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "MSR - Metropolis Street Racer (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "51109cd9e921839adb75f3c640fefea577d9ed9c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "MSR - Metropolis Street Racer (Europe) (En,Fr,De,Es) (Rev A)",
+      "sha1": [
+        "4482929f23f68dbf98d34dc5874624fde4a883b9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "MSR - Metropolis Street Racer (Europe) (En,Fr,De,Es) (Rev B)",
+      "sha1": [
+        "f9ca68528be95b7ae36d3cd66fc511a67403e392"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "MSR Opel Challenge (Europe) (Beta) (1999-05-19)",
+      "sha1": [
+        "9904153f376ff027ede397baec694cf69c5f4c7c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "MTV Sports - Skateboarding featuring Andy Macdonald (Europe)",
+      "sha1": [
+        "6e8c44eec5ad238470efd4bbe9f9710f11c90f37"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "MagForce Racing (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "2fb17d59780fbb9ee349e7e703308341ae341205"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Maken X (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "cb38c01cb0c32f03c50672945c5e716f37924a0a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Marvel vs. Capcom - Clash of Super Heroes (Europe)",
+      "sha1": [
+        "3c9d8271b5388177e4faef9d94286194018682ad"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Marvel vs. Capcom 2 - New Age of Heroes (Europe)",
+      "sha1": [
+        "3b7f34f0811e5d20f57a07858cfab7e4faa5d738"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Midway's Greatest Arcade Hits - Volume 1 (Europe)",
+      "sha1": [
+        "0b614b80ae5e80c7ab485c4524261f4ca770ce70"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Millennium Soldier - Expendable (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "950f256cb3d1feded566bab346c28f53b2aa9670"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "MoHo (Europe) (En,Fr,De)",
+      "sha1": [
+        "7bec0c7809d01a2edb6284c8c5e9b1d8b61e127a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Mortal Kombat Gold (Europe)",
+      "sha1": [
+        "cc78d4798c92d56741f10345cba4976f897543b3"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Mr. Driller (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "97d474700783e19b4220cddd9e9e1f567b5d9740"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "NBA 2K (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "852d248e10e634da2c0e4700a06b9b69a55511ee"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "NBA 2K2 (Europe)",
+      "sha1": [
+        "077e3e64eef7aaeeaf115b30c94984cfe1db9dee"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "NBA Hoopz (Europe) (En,Fr,De)",
+      "sha1": [
+        "d66463ebf936f737e9dcddbe90f26fc31fe1df8a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "NBA Showtime - NBA on NBC (Europe)",
+      "sha1": [
+        "6ad865673409955f24546a2730bffb3c1dcb84f8"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "NFL Blitz 2000 (Europe)",
+      "sha1": [
+        "20a309eabfa66e3d298e225e677ec65f71651064"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "NFL Quarterback Club 2000 (Europe)",
+      "sha1": [
+        "8405125c340ba84d98f44990b9be94337763e482"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "NHL 2K (Europe)",
+      "sha1": [
+        "7e51766d7596747a7b4388d970c85ac3965f929c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Neo XYX (Europe) (Unl)",
+      "sha1": [
+        "1a6c4cec92122d44799c1f10ab383e45230f2e36"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Next Tetris, The (Europe)",
+      "sha1": [
+        "51047dc9b10405c20028d62598c8ad19d88ce6ea"
+      ],
+      "refresh_rate": "50",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Nightmare Creatures II (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "9e43a5baebcc34ca576af6cb98fc5504316b981b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Nomad Soul, The (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "fc3d2480707037569ca39553bcf625dfea304a94"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Nomad Soul, The (France) (En,Fr,De,Es,It)",
+      "sha1": [
+        "800e1693297a09a054f1015c9e8117d614fb04ab"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Nomad Soul, The (Germany) (En,Fr,De,Es,It)",
+      "sha1": [
+        "ef73f775efc343c51e2e720a3b98b916cf5ca08a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Non Casual Encounter - Prologue (USA, Europe) (Unl)",
+      "sha1": [
+        "7bcf9b3a88faedde5db53399f7b39567aa57b3cc"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Orion's Puzzle Collection (Europe) (En,Fr) (Unl)",
+      "sha1": [
+        "a2fe917db4cc3049b6967ada8f7d48581e1ff3c6"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Outtrigger (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "ab104303349097d7c027fed9a03d3a0964bc08ad"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "POD 2 - Multiplayer Online (Europe)",
+      "sha1": [
+        "3083f8acc6f0a491127919f9eac6474f8212abda"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "PenPen (Europe) (En,Fr,De,Es,It,Nl)",
+      "sha1": [
+        "ea24e89fb6d63402e166780fbf787fcc279e28c6"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Phantasy Star Online (Europe) (En,Ja,Fr,De,Es)",
+      "sha1": [
+        "0abe8be3a5ea53f0abc70089cfd0cbea5763e0ca"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Phantasy Star Online Ver. 2 (Europe) (En,Ja,Fr,De,Es)",
+      "sha1": [
+        "4c2835c1f4b022c1f2faf2ccc1fb3a1db8e99427"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Philia - The Sequel to Elansar (Europe) (En,Fr) (Unl)",
+      "sha1": [
+        "f9b418949b557a9ff64922648bac71cfc2076f98"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Planet DC Cheats Band 1 fur Dreamcast (Germany) (Unl)",
+      "sha1": [
+        "ab1cc7b4b9f1122b55073dfb2ab13102e7b924ce"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Planet DC Cheats Band 2 fur Dreamcast (Germany) (Unl)",
+      "sha1": [
+        "245d389c6e5cbb92daa4cd0054a8f63815c96686"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Planet DC Cheats Volume 1 (UK) (Unl)",
+      "sha1": [
+        "9ca6fc4f75da49e1a9979415b0941658f20c7cf8"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Planet DC Cheats Volume 2 (UK) (Unl)",
+      "sha1": [
+        "684a29e907a9f601aec0bafd963b5bf3a6441dc9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Planet DC Cheats Volume 3 (Europe) (Unl)",
+      "sha1": [
+        "0b82c4f9b8a3ca67eced32e90b7a13e4d205cee1"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Planet Ring (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "16c371e0f6991114d02e0d3d04174adbb67d87aa"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Plasma Sword - Nightmare of Bilstein (Europe)",
+      "sha1": [
+        "d6e272b0b822b0324c5306b03d2ee0601b8c81b9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Power Stone (Europe)",
+      "sha1": [
+        "141cb36b9430c6c97b24eb92fe9e76fc3f317721"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Power Stone 2 (Europe)",
+      "sha1": [
+        "c633f881bf252517e3e147a402ee4ed7a449934a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Pro Pinball Trilogy (Europe)",
+      "sha1": [
+        "b485072244430dd083bba3e4a403e1780dec2fde"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Project Justice - Rival Schools 2 (Europe)",
+      "sha1": [
+        "69c73e4b81ccacb1966f995b1b438509bc2f55e3"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Psychic Force 2012 (Europe)",
+      "sha1": [
+        "32e751e1abe148a16a5d45587a8ff8076d7e923a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Quake III - Arena (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "95b58c23c3081f44a8d95482ab44a276e636422a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Qui veut gagner des millions (France)",
+      "sha1": [
+        "fb1c1e4d6717053ccfb89c8e09b267ad048bbbee"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Racing Simulation - Monaco Grand Prix (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "c3eb1d0cfb465c236b3e72a670304fec01d3623c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Racing Simulation 2 - Monaco Grand Prix On-Line (Europe)",
+      "sha1": [
+        "5f7d66f631e8aa2470a9cf322f1467fa2e907008"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Railroad Tycoon II (Europe) (En,Fr,De)",
+      "sha1": [
+        "c6a40312869519c9069d877814b4e58e6797f931"
+      ],
+      "refresh_rate": "50",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Rayman 2 - The Great Escape (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "65c3d128f56bd01164700d322dc6fbfa85ed3975"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Rayman 2 - The Great Escape (Europe) (En,Fr,De,Es,It) (Beta) (2000-01-17)",
+      "sha1": [
+        "5314e7f1f27d3975309a1652fa86d366bced2c19"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Re-Volt (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "9528fb9a58f81c6795d0e132c741b0d65ef4b0fa"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Ready 2 Rumble Boxing (Europe) (En,Fr,De)",
+      "sha1": [
+        "63c07a9873273a977790bfd09c875b7a1f2be6fd"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Ready 2 Rumble Boxing (UK)",
+      "sha1": [
+        "a6f1ab25e57fbc39328fb1297b606e69bee4baf0"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Ready 2 Rumble Boxing - Round 2 (Europe) (En,Fr,De)",
+      "sha1": [
+        "4869bcb5a0870d2481fda36c6f9bea3bbe674061"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Ready 2 Rumble Boxing - Round 2 (Europe) (En,Fr,De) (Beta) (2000-10-03)",
+      "sha1": [
+        "42a3735890e3053dbb69987e5f4a039da656e126"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Record of Lodoss War (Europe)",
+      "sha1": [
+        "e297367fcbf9c8ea2ff27543dc575e1b43f32573"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Record of Lodoss War (France)",
+      "sha1": [
+        "4a73347a214c3d831eab3c8641e2050453c943b6"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Record of Lodoss War (Germany)",
+      "sha1": [
+        "d7c496021b8bd81f59bb21e5065bdf110d2b78e3"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Red Dog - Superior Firepower (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "0f5dc4102d752ae9a5f808c6f066a74195b6b4fc"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Redux - Dark Matters (Europe) (Unl)",
+      "sha1": [
+        "d1f68373ff78657326d2a665a7f37c58ac1915e5"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Resident Evil - Code - Veronica (Europe) (Disc 1)",
+      "sha1": [
+        "2c988e5d42c3a457cbe0532bb476013394655c00"
+      ],
+      "refresh_rate": "50",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Resident Evil - Code - Veronica (Europe) (Disc 2)",
+      "sha1": [
+        "6b0c68854f34f83ca963a93db66a344e09878686"
+      ],
+      "refresh_rate": "50",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Resident Evil - Code - Veronica (France) (Disc 1)",
+      "sha1": [
+        "892d2b655adda4a275b207a7abb30b606ce3da43"
+      ],
+      "refresh_rate": "50",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Resident Evil - Code - Veronica (France) (Disc 2)",
+      "sha1": [
+        "ff55382b951beb9a8abb0a15e596e19061166fa8"
+      ],
+      "refresh_rate": "50",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Resident Evil - Code - Veronica (Germany) (Disc 1)",
+      "sha1": [
+        "ca70715a10232dc07f3b35997f7779c8120a8abc"
+      ],
+      "refresh_rate": "50",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Resident Evil - Code - Veronica (Germany) (Disc 2)",
+      "sha1": [
+        "31d2b50e67b461ef6824d80842b659b993d85281"
+      ],
+      "refresh_rate": "50",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Resident Evil - Code - Veronica (Spain) (Disc 1)",
+      "sha1": [
+        "2015027657fc79fee0f0ab9c3be3e18f10770e21"
+      ],
+      "refresh_rate": "50",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Resident Evil - Code - Veronica (Spain) (Disc 2)",
+      "sha1": [
+        "6b4a8812163f398de512a6b75060e1c9416b08df"
+      ],
+      "refresh_rate": "50",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Resident Evil 2 (Europe) (En,Fr) (Disc 1)",
+      "sha1": [
+        "ed484314bc8c92cd7890c3305c48c5a9d54a7979"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Resident Evil 2 (Europe) (En,Fr) (Disc 2)",
+      "sha1": [
+        "0c0731297bcceb5f51c8cee4897a08a97c35ae73"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Resident Evil 3 - Nemesis (Europe)",
+      "sha1": [
+        "bc844c27e4afca89386f4958c07ca40c5fa663a5"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Resident Evil 3 - Nemesis (Europe) (Fr,Es)",
+      "sha1": [
+        "eede5ac491d4e290e5d3bbdb398ae9cbbb56a757"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Resident Evil 3 - Nemesis (Germany)",
+      "sha1": [
+        "dfb7ba2f0c305854d9c5e1dd989e0af0be9f0374"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Rez (Europe) (En,Ja,Fr,De,Es,It)",
+      "sha1": [
+        "96149e1d5aac8ece67c7cf9414b58298fb06c607"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Roadsters (Europe) (En,Fr,De,Es,It,Nl)",
+      "sha1": [
+        "ed5ac0c8ac46a5b8bbd309d23141075e42ed1dfe"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Rush Rush Rally Racing (Europe) (Unl)",
+      "sha1": [
+        "04793e385faae06756fe1441d49dd230bbb176f2"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Rush Rush Rally Reloaded (Europe) (En,Fr,De,Es,It,Nl) (Unl)",
+      "sha1": [
+        "6ccdeb094b43a9c2ff8fb1b8c8bd4b7bf533f0c5"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Rush Rush Rally Reloaded (Europe) (En,Fr,De,Es,It,Nl) (Unl) (Rerelease)",
+      "sha1": [
+        "924351e7602d5fbc95aa853ee2cef677f3a0e8dd"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Rush Rush Rally Reloaded (UK) (En,Fr,De,Es,It,Nl) (Unl) (Sample)",
+      "sha1": [
+        "bc3d0f50477aca75c12cdbcb9519de69ab5332a4"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Samba de Amigo (Europe)",
+      "sha1": [
+        "a20bad8281cebbf474307852bb6c6f313b26857e"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "San Francisco Rush 2049 (Europe) (En,Fr,De,Es,It,Nl)",
+      "sha1": [
+        "0b5ed6c47f7525a400c371a8f3a1dc4ff63bf68c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "San Francisco Rush 2049 (Europe) (En,Fr,De,Es,It,Nl) (Beta) (2000-08-07)",
+      "sha1": [
+        "c7cd612f0f209fccfd0914445ff0846a35b9b68d"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Sega Bass Fishing (Europe)",
+      "sha1": [
+        "b758ad47cf944529b8b1342a3f2799c26b0b64d2"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Sega Extreme Sports (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "a8021c37cefe5665d437e6ed96954a52f5632cfb"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Sega GT (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "d33669e6233ed2d9b222c523868d7905dcf67614"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Sega Rally 2 (Europe)",
+      "sha1": [
+        "11d263013eeb81cc9d68bf53ccff0b920656a9ad"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Sega Rally 2 (Europe) (Rev 1)",
+      "sha1": [
+        "3999ffdee44354b49a3e41acb5a609b6b4baf07e"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Sega Worldwide Soccer 2000 (Europe) (Beta) (1999-02-10)",
+      "sha1": [
+        "68caff8746e8f0657fd18615dd7c8e583a374176"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Sega Worldwide Soccer 2000 (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "691bdd0a58d09f65904dd2a29b881050a602921f"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Sega Worldwide Soccer 2000 - Euro Edition (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "3ca4667e327eab4e54543ead1a9c4cea4d163f9c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Shadow Man (Europe) (En,Fr,Es,It)",
+      "sha1": [
+        "22ea1e06843dd2f7000d77e228d21c3317307b80"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Shadow Man (Germany)",
+      "sha1": [
+        "982b6e63f5e0cb8c69978ad3855a313f221bcac3"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Shenmue (Europe) (En,Fr,De,Es) (Disc 1)",
+      "sha1": [
+        "f10cdc216bca94f87aa147d68c132fe628c7c9c0"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Shenmue (Europe) (En,Fr,De,Es) (Disc 2)",
+      "sha1": [
+        "0281e034a68fbe8e769b95622cbeb32ad2cdd464"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Shenmue (Europe) (En,Fr,De,Es) (Disc 3)",
+      "sha1": [
+        "e7a8f2ebdc73f209f49ef0c38795090147bef2ca"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Shenmue (Europe) (En,Fr,De,Es) (Shenmue Passport)",
+      "sha1": [
+        "3aeb111606755949054972826c20166ce21879d4"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Shenmue II (Europe) (En,Fr,De,Es) (Disc 1)",
+      "sha1": [
+        "0da8a28d937f46a23c7098ee9cc751422c5ec599"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Shenmue II (Europe) (En,Fr,De,Es) (Disc 2)",
+      "sha1": [
+        "54e674e4ca28bc9a3d44622f77dcfdab819e3ab6"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Shenmue II (Europe) (En,Fr,De,Es) (Disc 3)",
+      "sha1": [
+        "bd4089232efefa0ae0d93a9697cdaa79efc5c8df"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Shenmue II (Europe) (En,Fr,De,Es) (Disc 4)",
+      "sha1": [
+        "a1d2a454051b982ce912bae22990fe0c6c48b575"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Silent Scope (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "a5f29353cfac7ef6709260ac48043e861b223cc1"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Silver (Europe) (En,Nl)",
+      "sha1": [
+        "60507cdd25e69844dc44e40e9b66763f87c16f64"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Silver (France) (Fr,It,Pt)",
+      "sha1": [
+        "6ce04bab9fb6e292a6f6b3ec6acfaf6558eb996a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Silver (Germany)",
+      "sha1": [
+        "1f1208f2acb483276e41260aff8f524523493f1d"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Silver (Spain)",
+      "sha1": [
+        "4de0005b17fa0ef495b40fee92554de44cde4945"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Skies of Arcadia (Europe) (En,Fr,De,Es) (Disc 1)",
+      "sha1": [
+        "19a0d1741fc7995fc8ab2c76e35932374307c814"
+      ],
+      "refresh_rate": "50",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Skies of Arcadia (Europe) (En,Fr,De,Es) (Disc 2)",
+      "sha1": [
+        "c1bfe052f993331ba3b81123b1e40ecdfab36fe1"
+      ],
+      "refresh_rate": "50",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Slave Zero (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "a700a046c6ff14a64b98d4e9b898846c1365bbb5"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "SnoCross Championship Racing (Europe) (En,Fr,De)",
+      "sha1": [
+        "b57a6827e07e9d94e54a21228016908bdc3a9025"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Snow Surfers (Europe)",
+      "sha1": [
+        "f33519b7d260a071739578b6197356222a3f2d00"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Soldier of Fortune (Europe) (En,Fr,De)",
+      "sha1": [
+        "a43317cb51cd03a96c35233e9707b7aff35cff19"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Sonic Adventure (Europe) (En,Ja,Fr,De,Es)",
+      "sha1": [
+        "cc951a76c2f5681712f1410c618ffd9dc376d79d"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Sonic Adventure 2 (Europe) (En,Ja,Fr,De,Es)",
+      "sha1": [
+        "2540e7c358ca528ab8ec715679e9ac50258f6e23"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Sonic Adventure 2 (Europe) (En,Ja,Fr,De,Es) (Beta) (2001-05-21)",
+      "sha1": [
+        "5cd927f168321244625111723fc8315f672602b9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Sonic Shuffle (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "a2936950098a1fa80d09068c856dd9375c459e0d"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Soul Fighter (Europe)",
+      "sha1": [
+        "995802aed532460ce79658c4549cb2dd19304709"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Soulcalibur (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "b25ac5dbf410dd89f8a021984ddf4b01013a8554"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "South Park - Chef's Luv Shack (Europe)",
+      "sha1": [
+        "d8d0962cb3d099d647169b772607733bfe635f56"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "South Park Rally (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "1862bb61364d3cad007ec3353976529c35205e86"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Space Channel 5 (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "2a104f1b54739bfbaee9725693071d5b84fd6b43"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Space Channel 5 (Europe) (En,Fr,De,Es) (Beta) (2000-08-10)",
+      "sha1": [
+        "b2af09c2282113bbe9dd9a132b712cfeec23fac7"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Spawn - In the Demon's Hand (Europe)",
+      "sha1": [
+        "4fd7c0ca91f1d871ac46d19f03ca0ef481d7bb0a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Spec Ops II - Omega Squad (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "dcff8bf4f05bd023bd06a76e7c56689cc8b0e4e8"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Speed Devils (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "8945fb954a8b2287e862bf9bfacc3003ec3c303c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Speed Devils - Online Racing (Europe)",
+      "sha1": [
+        "7d357c5e836da30464d89f4bd1b9509e8268fd19"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Spider-Man (Europe)",
+      "sha1": [
+        "b655ecc73aa4445ebe9c4979259ea587333c3bd9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Spirit of Speed 1937 (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "7124f9e2db3925313f63522dd19f884cf3b4fb67"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Star Wars - Demolition (Europe)",
+      "sha1": [
+        "af4a1dd7455e54a086d118d2f9553f48e3f466a8"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Star Wars - Episode I - Jedi Power Battles (Europe)",
+      "sha1": [
+        "e98816dda7aca07696257238b8c11ccd36bf1ba0"
+      ],
+      "refresh_rate": "50",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Star Wars - Episode I - Racer (Europe)",
+      "sha1": [
+        "156de0ec64d650de6d08394cf812a125a05bd072"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "StarLancer (Europe)",
+      "sha1": [
+        "0fc035a2a0b2f12a7909f83d6bc045590ece3905"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Street Fighter Alpha 3 (Europe)",
+      "sha1": [
+        "50397d5a33cd5b2446d2a9147c748dc436e6f4b7"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Street Fighter III - 3rd Strike (Europe)",
+      "sha1": [
+        "f946987178445fb104d85c771b923d9188d86919"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Street Fighter III - Double Impact (Europe)",
+      "sha1": [
+        "4e031e64c8bc2b49b932d58c4cd8831cdb03602c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Stunt GP (Europe) (En,Fr,De,Es,It,Nl,Sv)",
+      "sha1": [
+        "5a57c572ed418c5276ba753ffd96dabe93660cda"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Stupid Invaders (Europe) (En,Fr,De,It) (Disc 1)",
+      "sha1": [
+        "2f2af5d7aa78794244ca32eaa6310c83ba7e7266"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Stupid Invaders (Europe) (En,Fr,De,It) (Disc 2)",
+      "sha1": [
+        "fd3ef05411d03f9299ca1ed3fd15b9518fda2ddb"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Stupid Invaders (France) (Disc 1)",
+      "sha1": [
+        "3377a4d1888aef9d3fde6a4ea2d52ae30618ca75"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Stupid Invaders (France) (Disc 2)",
+      "sha1": [
+        "329382f0ab2cdb591d723028571bb4499ca0cd81"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Sturmwind (Europe) (Unl) (Rerelease)",
+      "sha1": [
+        "b93d166e661661b9c507807d2995e3ef97f312ac"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Super Magnetic Neo (Europe) (En,Fr,De)",
+      "sha1": [
+        "815b3be530a5b330224e835d461b017089d0ff53"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Super Runabout - San Francisco Edition (Europe)",
+      "sha1": [
+        "cbf95ed9496d0dea9e8be686e5d75ff0818ece93"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Surf Rocket Racers (Europe)",
+      "sha1": [
+        "cde90cea66a81623cdc4a0195bb26ad57603903f"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Suzuki Alstare - Extreme Racing (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "cca4aacc4c41fc4569a14df70080b46042ee62fa"
+      ],
+      "refresh_rate": "50",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Sword of the Berserk - Guts' Rage (Europe)",
+      "sha1": [
+        "6db6368980400be77df35fa23c3942e432143f1b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Sydney 2000 (Australia)",
+      "sha1": [
+        "12845d643689550911a90308519835b42a5e89bd"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Sydney 2000 (Europe)",
+      "sha1": [
+        "544f2abf73cf4fef8cbd2d75e524f6e8305e43d2"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Sydney 2000 (France)",
+      "sha1": [
+        "18c2d11d1135000f8512e5dfb6c3faf5f68f7f63"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Sydney 2000 (Germany)",
+      "sha1": [
+        "763fddb3b5cb392282925b42cd38aeffb68ae3bc"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Sydney 2000 (Italy)",
+      "sha1": [
+        "fbcf5932f1554b8043d8a46e642c84439d7fc47e"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Sydney 2000 (Spain)",
+      "sha1": [
+        "6c9136d835016e17a4c01558248438b5c4415652"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Taxi 2 - Le Jeu (France)",
+      "sha1": [
+        "b5f9198dd0610d5dd339b80b3a4c20b4e9dd7934"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Teapot Tech Demo (Europe) (Proto) (2001-08-21)",
+      "sha1": [
+        "0079d9cdda1a8acd7f5940a141f463e454137d2a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Tech Romancer (Europe)",
+      "sha1": [
+        "2eaa2006b7bf789591bdf91b6db6a663876ec71d"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Tee Off (Europe)",
+      "sha1": [
+        "d0d37fc24c557344fb6d43efb97c618a66e1be31"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Tee Off (Europe) (Beta) (1999-12-19)",
+      "sha1": [
+        "753fd0c14d307e5dbe8dd25c85e6d0858702dfc6"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Time Stalkers (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "2937479e14ff2f0f2075cdad21657d4771a7d024"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Tokyo Highway Challenge (Europe)",
+      "sha1": [
+        "ffdd14922fc54b8a88bbe944228399f89ebc67f6"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Tokyo Highway Challenge 2 (Europe)",
+      "sha1": [
+        "598c8559b8a69ccbeb8a5d01d45a7dc2403c7365"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Tom Clancy's Rainbow Six - Rogue Spear + Mission Pack - Urban Operations (Europe)",
+      "sha1": [
+        "0d23bcbbf65c79da3836e341f73a840503f8b647"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Tom Clancy's Rainbow Six - Rogue Spear + Mission Pack - Urban Operations (France)",
+      "sha1": [
+        "7d388901de21aa22349fd993290eb2682d17e480"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Tom Clancy's Rainbow Six - Rogue Spear + Mission Pack - Urban Operations (Germany)",
+      "sha1": [
+        "91e72682632b4f2b9d4dd2c5b50929ee9e771e76"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Tom Clancy's Rainbow Six incl. Eagle Watch Missions (Europe)",
+      "sha1": [
+        "66682451f86afae9abac3a98ff804e7fefd21529"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Tom Clancy's Rainbow Six incl. Eagle Watch Missions (France)",
+      "sha1": [
+        "8ee4f2340affb93e10df1db4d8a9ae01cb35aa64"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Tom Clancy's Rainbow Six incl. Eagle Watch Missions (Germany)",
+      "sha1": [
+        "7887be9ead55bc074cebf783f27571ff0ef0c42a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Tomb Raider - Die Chronik (Germany)",
+      "sha1": [
+        "3307a86ea5eb5e0b56c6e34ec4de8f6869d60db5"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Tomb Raider - La Revelation finale (France)",
+      "sha1": [
+        "32eec1cb488732ad78cad1a517b4b9640ab4fd2a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Tomb Raider - Sur les traces de Lara Croft (France)",
+      "sha1": [
+        "a2a3aa2ff24753c9b8267dc62b85ad7d05820fe3"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Tomb Raider - The Last Revelation (Europe)",
+      "sha1": [
+        "a6d5d40fb9bc3be44290957dca219f7f35d8ca57"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Tomb Raider - The Last Revelation (Italy)",
+      "sha1": [
+        "f646a6e9d8fc0d02a8f3e92888e9f1bd9a084c88"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Tomb Raider - The Last Revelation (Spain)",
+      "sha1": [
+        "02f4e60b8d3f1c91df54340e0f14c5a16cf66085"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Tomb Raider Chronicles (Europe)",
+      "sha1": [
+        "f50938a09ba66d8e3db1629281ec9c4a1fef394a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Tomb Raider Chronicles (Spain)",
+      "sha1": [
+        "e7889feec8492f2355a59fcc95e427f32e3f5405"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Tomb Raider Chronicles - La Leggenda di Lara Croft (Italy)",
+      "sha1": [
+        "64e5dffe24af037f574e07b09b7cef9517846e10"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Tomb Raider IV - The Last Revelation (Germany)",
+      "sha1": [
+        "0312e7220507778ede3ee96e861f8f46ec40605c"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Tony Hawk's Pro Skater 2 (Europe)",
+      "sha1": [
+        "87d1870928bbc98cddf7dd451e931ddf12c4236e"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Tony Hawk's Pro Skater 2 (Germany)",
+      "sha1": [
+        "5149ddd2338850a23220de1749412cbd886d0839"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Tony Hawk's Skateboarding (Europe)",
+      "sha1": [
+        "5be17339de55a2d46f4a5466ab401f6289bb3770"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Toy Commander (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "1fd48cbca9d05e6e1b49e2fb36b1c7d5b638af75"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Toy Racer (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "9e3016056640c32e452b9c24b1feeee2a246c28f"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "TrickStyle (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "2e16aac3685ae6b1a54bfde3c61531e30d2af659"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "UEFA Dream Soccer (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "3df3356f61f63301938d2173f89fd20f681cf0ae"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "UEFA Dream Soccer (France) (En,Fr,De,Es)",
+      "sha1": [
+        "26be853649acceab348050a3e8018c1c0359dc14"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "UEFA Dream Soccer (Germany) (En,Fr,De,Es)",
+      "sha1": [
+        "af4945fa3d738dfa0e4e474e1241b925ff7a6e8f"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "UEFA Dream Soccer (Spain) (En,Fr,De,Es)",
+      "sha1": [
+        "8f5cbea1cbae2615eb93edf4dd2623db39015e8a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "UEFA Striker (Europe) (En,Fr,De,Es,It,Nl)",
+      "sha1": [
+        "f574e431368100a8fb331ab4de5e683ffe701869"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "UEFA Striker (Europe) (En,Fr,De,Es,It,Nl) (Beta) (1999-09-01)",
+      "sha1": [
+        "86f012f7ff361fc5c9e958f232ea873e4b3d66ee"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Ultimate Cheats - Volume 2 (UK) (Unl)",
+      "sha1": [
+        "6515c8cd68b290aeffd39184ecac449e0f5dc5e9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Ultimate Cheats Collection (UK) (Demo) (Unl)",
+      "sha1": [
+        "3a89eb15593a8a2fb3819a368a7ce47d402f2d6b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Ultimate Fighting Championship (Europe)",
+      "sha1": [
+        "f6a0b457fe4ae6bb9d018087accccdaafec932ea"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Unreal Tournament (Europe)",
+      "sha1": [
+        "41ea845c7b1290db472dcd6c677518e46fc85da3"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Urban Chaos (Europe) (En,Fr)",
+      "sha1": [
+        "c12c692c9b5a8ae95dbf03d18a72ac41ef7585d2"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "V-Rally 2 - Expert Edition (Europe) (En,Fr,De)",
+      "sha1": [
+        "93e6926a1dcaaa702cfe113ce5bec0f34c719481"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Vanishing Point (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "51882ed805efda8394f570db61c0a0017374cacf"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Vigilante 8 - 2nd Offense (Europe)",
+      "sha1": [
+        "bb629a72287d18aff943cfdcf1b9e4b6c2a359e3"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Virtua Athlete 2K (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "346ad7c6ad0851afbbd98170d583dc181824b47a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Virtua Fighter 3tb (Europe)",
+      "sha1": [
+        "8c1dd10360022f1a162256f68a1aa246583185f6"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Virtua Striker 2 Ver. 2000.1 (Europe)",
+      "sha1": [
+        "7695e899d568ad0b94a428003dc4d9a94ee3b88a"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Virtua Striker 2 Ver. 2000.1 (Europe) (Beta) (1999-11-29)",
+      "sha1": [
+        "afaf774f921cd56e5141e75f931efdda176dfab6"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Virtua Tennis - Sega Professional Tennis (Europe) (Beta) (2000-06-15)",
+      "sha1": [
+        "acbca84e347a37937b2650ff735b52357524584f"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Virtua Tennis - Sega Professional Tennis (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "ff45222c0532f55462b85ab388217d197c92bf8e"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Virtua Tennis - Sega Professional Tennis (Europe) (En,Fr,De,Es) (Beta) (2000-07-14)",
+      "sha1": [
+        "a5f5217c64228935b60a7bf46c276172ff988c95"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Virtua Tennis 2 - Sega Professional Tennis (Europe) (En,Ja,Fr,De,Es)",
+      "sha1": [
+        "15b4dd86a1912308989510793c9add75a9e4b681"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "WWF Attitude (Europe)",
+      "sha1": [
+        "8cac39ff46e5db933be10a5b4636509ed854bd15"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "WWF Attitude (Germany)",
+      "sha1": [
+        "b48c9f6ecd9ac79bddddb73b53fd2b9d5b9e1246"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "WWF Royal Rumble (Europe)",
+      "sha1": [
+        "37b270fe4beea272ea4cb269e22104d0b9da7842"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Wacky Races (Europe) (En,Fr,De,Es,It,Nl)",
+      "sha1": [
+        "e48d1b0494e77ce46d727800e9a712678ac7a76f"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Walt Disney World Quest - Magical Racing Tour (Europe) (En,Fr,De,Es,It)",
+      "sha1": [
+        "0fa57645ef2464252ce30759e180b4defaecd9f9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Wetrix+ (Europe) (En,Fr,De)",
+      "sha1": [
+        "cd5432ff39806feddc89ebe9532c3b45f0067a29"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Who Wants to Be a Millionaire (Europe)",
+      "sha1": [
+        "848d3aecfc648c8a263fbf677bf31668edfc3f0f"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Wild Metal (Europe) (En,Fr,De,Es,It,Pt)",
+      "sha1": [
+        "93d780252a19f574559a27d22aa68fd626f71822"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Wind and Water - Puzzle Battles (Europe) (En,Ja) (Unl)",
+      "sha1": [
+        "623455fdef46067512dddf4706bdf993c1bcc008"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Wind and Water - Puzzle Battles (Europe) (En,Ja) (Unl) (Rerelease)",
+      "sha1": [
+        "6cc43200f5310ec5fd2348d02a4a17a66ddb21c6"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Worms Armageddon (Europe) (En,Fr,De,Nl,Sv,No,Da)",
+      "sha1": [
+        "32f755b7c872ab923643061348f676a80352ff12"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Worms World Party (Europe) (En,Fr,De,Es,It,Nl,Sv,Da)",
+      "sha1": [
+        "2ff13c3885c99128faafc8267a27f967286fde9b"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    },
+    {
+      "name": "Zombie Revenge (Europe) (En,Fr,De,Es)",
+      "sha1": [
+        "3bc27aab00daced33a40b85ee0b038708349a7a9"
+      ],
+      "refresh_rate": "50/60",
+      "source": "segaretro.org List of 50Hz-only PAL Dreamcast games, snapshot 2026-12-13 (archive capture 2024-02-21); VGA-60 and holds-when-forced code/DC-X support count as 60 Hz per project ruling"
+    }
+  ]
+}
